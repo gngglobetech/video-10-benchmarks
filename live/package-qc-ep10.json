@@ -1,0 +1,124 @@
+{
+  "final_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "bit_rate": "328894",
+        "nb_frames": "25065"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "bit_rate": "191034",
+        "nb_frames": "39165"
+      }
+    ],
+    "format": {
+      "duration": "835.500000",
+      "size": "55222593",
+      "bit_rate": "528762"
+    }
+  },
+  "stream_checks": {
+    "video_1920x1080": true,
+    "fps_30": true,
+    "h264": true,
+    "aac": true,
+    "audio_48000": true,
+    "audio_stereo": true,
+    "video_frames_match": true,
+    "no_silent_gap_over_3s": true,
+    "srt_coverage_100": true,
+    "cards_22": true,
+    "per_chapter_levels_present": true,
+    "no_clipping": true,
+    "chapter_means_uniform_within_3db": true
+  },
+  "chapter_levels": [
+    {
+      "chapter": "coldopen",
+      "file": "vo-coldopen.wav",
+      "mean_db": -27.7,
+      "max_db": -4.4
+    },
+    {
+      "chapter": "method",
+      "file": "vo-method.wav",
+      "mean_db": -27.4,
+      "max_db": -5.4
+    },
+    {
+      "chapter": "prefill",
+      "file": "vo-prefill.wav",
+      "mean_db": -27.3,
+      "max_db": -4.3
+    },
+    {
+      "chapter": "decode",
+      "file": "vo-decode.wav",
+      "mean_db": -27.6,
+      "max_db": -4.6
+    },
+    {
+      "chapter": "cache",
+      "file": "vo-cache.wav",
+      "mean_db": -27.5,
+      "max_db": -3.8
+    },
+    {
+      "chapter": "workload",
+      "file": "vo-workload.wav",
+      "mean_db": -27.3,
+      "max_db": -4.0
+    },
+    {
+      "chapter": "limits",
+      "file": "vo-limits.wav",
+      "mean_db": -27.6,
+      "max_db": -6.2
+    },
+    {
+      "chapter": "caveats",
+      "file": "vo-caveats.wav",
+      "mean_db": -27.4,
+      "max_db": -5.0
+    },
+    {
+      "chapter": "gap",
+      "file": "vo-gap.wav",
+      "mean_db": -27.5,
+      "max_db": -4.2
+    }
+  ],
+  "final_audio_level": {
+    "mean_db": -30.5,
+    "max_db": -6.8,
+    "exit": 0
+  },
+  "srt_audit": {
+    "source": "render-transcript-ep10.json",
+    "whisper_segments": 234,
+    "cues": 234,
+    "video_duration_s": 835.5,
+    "transcript_duration_s": 835.496,
+    "srt_end_s": 835.5,
+    "coverage_s": 835.5,
+    "coverage_pct": 100.0,
+    "gaps": 0,
+    "overlaps": 0,
+    "max_lines_per_cue": 2,
+    "srt_path": "repo\\05-exports\\video-10-draft-v1.srt"
+  },
+  "timeline_total_s": 835.4962,
+  "max_narration_silence_s": 1.0
+}

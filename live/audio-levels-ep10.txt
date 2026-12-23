@@ -1,0 +1,35 @@
+VIDEO 10 draft v1 — packaging / audio QC (fresh)
+final: video-10-draft-v1.mp4 duration=835.500000 size=55222593 bit_rate=528762
+video stream: h264 1920x1080 30/1 fps, frames=25065, pix=yuv420p
+audio stream: aac 48000 Hz, channels=2, bit_rate=191034
+timeline total: 835.4962s / total_frames 25065 / max narration gap 1.0s
+
+per-chapter VO WAV levels (volumedetect):
+  coldopen mean -27.7 dB / max -4.4 dB
+  method   mean -27.4 dB / max -5.4 dB
+  prefill  mean -27.3 dB / max -4.3 dB
+  decode   mean -27.6 dB / max -4.6 dB
+  cache    mean -27.5 dB / max -3.8 dB
+  workload mean -27.3 dB / max -4.0 dB
+  limits   mean -27.6 dB / max -6.2 dB
+  caveats  mean -27.4 dB / max -5.0 dB
+  gap      mean -27.5 dB / max -4.2 dB
+chapter mean range: -27.7 .. -27.3 dB (delta 0.4 dB)
+final render audio: mean -30.5 dB / max -6.8 dB
+
+checks: {
+  "video_1920x1080": true,
+  "fps_30": true,
+  "h264": true,
+  "aac": true,
+  "audio_48000": true,
+  "audio_stereo": true,
+  "video_frames_match": true,
+  "no_silent_gap_over_3s": true,
+  "srt_coverage_100": true,
+  "cards_22": true,
+  "per_chapter_levels_present": true,
+  "no_clipping": true,
+  "chapter_means_uniform_within_3db": true
+}
+SRT audit: {"source": "render-transcript-ep10.json", "whisper_segments": 234, "cues": 234, "video_duration_s": 835.5, "transcript_duration_s": 835.496, "srt_end_s": 835.5, "coverage_s": 835.5, "coverage_pct": 100.0, "gaps": 0, "overlaps": 0, "max_lines_per_cue": 2, "srt_path": "E:\\youtube\\05-exports\\video-10-draft-v1.srt"}

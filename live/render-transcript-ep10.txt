@@ -1,0 +1,234 @@
+[00:00] Everybody told me eight Tesla V100s were too old to be fast,
+[00:04] so I stopped guessing and measured.
+[00:06] I ran DeepSeek V4.1 Flash, the 1214 checkpoint
+[00:11] on my home lab, eight V100s, three 32 gigabyte cards
+[00:16] and five 16 gigabyte cards, 176 gigabytes of VRAM,
+[00:22] 503 gigabytes of RAM.
+[00:24] I measured prompt reading, decode speed, prompt reuse,
+[00:28] concurrency, cold starts, and then I pulled five days
+[00:32] of real traffic from the server logs.
+[00:35] This is not an installation tutorial.
+[00:38] This is the performance receipt.
+[00:40] Let's see how fast this open model really is
+[00:43] and where it slows down.
+[00:45] Quick method disclosure.
+[00:47] The gold standard is Maya's official command line bench
+[00:50] on version 1.2.35 with prompt reads at 2,000
+[00:55] and 8,000 tokens and three timed answers.
+[00:59] That bench loads its own engine,
+[01:01] so it needs the server stopped.
+[01:03] I did not stop or restart the box.
+[01:06] Instead, every synthetic number here is a live API probe.
+[01:11] Greedy sampling, temperature zero, thinking off,
+[01:14] fixed prompts, 256 token cap.
+[01:17] It is not a controlled engine bench
+[01:20] and I label it that way on every card.
+[01:23] Real use numbers come from read-only captures
+[01:25] of the live meter and logs taken today at 1644 Eastern.
+[01:31] Version story once.
+[01:33] The model is DeepSeek v4.1 flash 1214.
+[01:37] Official DeepSeek API DeepSeek flash
+[01:40] serves that same 1214 checkpoint.
+[01:43] The engine timeline is 1.2.19, December 15th.
+[01:48] 1.2.21, December 16th,
+[01:51] the day the model was installed.
+[01:54] 1.2.22, December 17th, and 1.2.35
+[02:00] tagged December 20th and running since December 21st.
+[02:04] Two engine upgrades happened after install.
+[02:07] The model pack stayed the same.
+[02:09] That is the whole install story.
+[02:12] Start with prompt reading,
+[02:14] because that decides how long you wait
+[02:16] before the first token appears.
+[02:18] Three cold prompts at roughly 2,000 tokens each,
+[02:22] with unique openings so no prefix cache could help.
+[02:26] Read at a median 660.9 tokens per second.
+[02:30] At roughly 8,000 tokens,
+[02:32] three cold prompts read at 1,085 tokens per second.
+[02:37] The ranges were tight,
+[02:39] 660.8 to 661.2,
+[02:43] and 1,084.7 to 1,086.9.
+[02:48] Prompt reading gets faster as the prompt gets longer,
+[02:51] because fixed overhead spreads over more tokens.
+[02:55] At depth, one cold 65,000 token prompt read
+[02:59] at 1,754 tokens per second,
+[03:03] finishing in about 37 seconds.
+[03:05] One cold 262,000 token prompt ran at 1,672 tokens a second,
+[03:13] taking about 157 seconds.
+[03:16] So a huge fresh context is fast per token,
+[03:20] but the first wait is minutes.
+[03:22] That is the cost the cache exists to avoid.
+[03:25] Decode speed is where the honesty gets interesting.
+[03:28] I ran six answers on the standard bench style topics,
+[03:32] a Python CSV parser,
+[03:34] photosynthesis explained step by step,
+[03:37] and an HTML canvas animation.
+[03:39] The median decode speed was 74.6 tokens per second,
+[03:44] with a range from 57.3 to 85.
+[03:47] The code and HTML topics ran around 74 to 85.
+[03:52] The photosynthesis explanation ran around 57 to 58.
+[03:56] DSPARK draft acceptance was 85.75%.
+[04:01] 1,059 drafts kept out of 1,235.
+[04:06] Then ordinary text,
+[04:08] three plain narrative prompts ran
+[04:10] at a median 40.1 tokens per second,
+[04:12] 39.1 to 41.2.
+[04:16] The six plain summaries from the earlier long prompt probes
+[04:19] ran at a median 47.6, 44.8 to 53.3.
+[04:24] Pooled ordinary text was 45.5 tokens per second,
+[04:29] range 39.1 to 53.3,
+[04:32] with 77.3% draft acceptance.
+[04:36] Structured topics ran roughly 1.6 times faster
+[04:39] than ordinary probes.
+[04:41] Speculation predicts structured output much better.
+[04:44] Now compare real traffic.
+[04:46] The server log had 557 parsed completed generations.
+[04:51] Decode median was 50.8 tokens per second,
+[04:55] 10th percentile 39.0, 90th percentile 71.5.
+[05:00] Median answer was 600 tokens in 17 seconds.
+[05:04] Expert cache hit was 99.5 to 100%, median 100.
+[05:09] Engine summaries across 871 logged requests
+[05:13] show explicit DSPARC acceptance at 72.24%
+[05:18] and draft acceptance 72.0%.
+[05:22] One sample request,
+[05:23] 2,043 drafts of 2,304 kept,
+[05:28] but explicit DSPARC 513 of 737, 69.6%.
+[05:34] Read the field carefully.
+[05:36] Cache reuse is the real superpower.
+[05:39] Fresh meter at 1644 Eastern,
+[05:42] 1,655 requests pushed 450.6 million prompt tokens
+[05:48] through the server.
+[05:50] 423.3 million of those were cache hits.
+[05:53] 93.93% hit the cache.
+[05:57] Only 27.4 million tokens were fresh input.
+[06:01] The server produced 2.1 million output tokens.
+[06:05] Average request was about 272,000 prompt tokens
+[06:09] and 1,280 output tokens.
+[06:13] Here is a real request from the engine log.
+[06:16] Request 32 had 676,063 prompt tokens.
+[06:21] 675,715 were reused.
+[06:26] Only 348 were read fresh in 3.6 seconds
+[06:30] at 97 tokens per second.
+[06:33] Then it generated 2,577 tokens in 38.9 seconds
+[06:39] at 66.2 tokens per second.
+[06:42] That means 99.95% of that prompt was a cache hit.
+[06:47] My depth probes show the same lever.
+[06:50] A 65,000 token repeat reused 65,534 tokens from cache
+[06:57] and spent 37.8 milliseconds reading one new token.
+[07:01] A 262,000 token repeat reused 262,142 tokens from cache
+[07:09] and spent 37.9 milliseconds.
+[07:12] Compare that to 157 seconds cold.
+[07:16] First touch costs minutes.
+[07:18] Every reused turn costs milliseconds.
+[07:21] The meter window was 5.74 days, 137.9 hours
+[07:27] since install night on December 16th.
+[07:29] Daily rows tell the story better than totals.
+[07:33] December 17th, 143 requests, cache hit rate 96.8%.
+[07:39] December 19th, 211 requests, cache hit rate only 40.4%,
+[07:45] a fresh reading day.
+[07:47] December 20th, 438 requests, cache hit rate 95.5%.
+[07:53] December 21st, 789 requests, cache hit rate 99.2%.
+[08:00] December 22nd by 1644, 73 requests, cache hit rate 92.2%.
+[08:07] December 18th had no model traffic.
+[08:10] Across the engine request summaries,
+[08:13] 871 logged requests pushed 243.5 million prompt tokens,
+[08:19] 98.93% reused and generated 1.06 million tokens.
+[08:25] Segment decode medians were 49.6, 52.3,
+[08:30] and 44.4 tokens per second.
+[08:33] Context depth was real, not a demo.
+[08:36] 657 logged requests had at least 100,000 prompt tokens,
+[08:41] 166 had at least 512,000,
+[08:44] and the largest prompt reached 676,063 tokens.
+[08:50] This box is serving long agent sessions.
+[08:52] Limits showed up as well.
+[08:54] The log has one canceled disconnect,
+[08:57] zero tokens in 269 seconds.
+[09:00] The longest engine wait was 272 seconds
+[09:03] for a request queued behind a long prompt read
+[09:06] with warnings up to 253 seconds.
+[09:09] Cold start took 220 seconds.
+[09:12] The server restarted today at 1546
+[09:15] and became ready at 155029.
+[09:18] None of that was me touching the engine.
+[09:21] Concurrency changed today.
+[09:23] The config was updated at 3.46 PM Eastern to parallel three
+[09:28] and the server now reports three total slots, not two.
+[09:32] The server log says three conversations at once.
+[09:35] Three slots still share eight GPUs.
+[09:38] In a live burst, three simultaneous 256 token calls
+[09:43] decoded at 25.6, 25.4, and 41.4 tokens per second,
+[09:48] median 25.6.
+[09:52] Together they finished in about 10.3 seconds,
+[09:55] aggregate 71.4 tokens per second,
+[09:58] almost the same as one solo structured request at 74.6.
+[10:04] Slots add concurrency capacity, not three times the throughput.
+[10:08] A fourth simultaneous request waited 6.5 seconds
+[10:12] for a slot, then decoded at 35.6 tokens per second.
+[10:17] So three slots queue at four requests.
+[10:19] Memory is tight by design.
+[10:21] At capture, the eight cards held 168 gigabytes
+[10:25] of their 176 gigabyte capacity.
+[10:28] RAM had 461 gigabytes available.
+[10:32] Swap stayed unused.
+[10:34] The engine fills VRAM with experts to a small reserve.
+[10:38] The model context is 1,048,576 tokens
+[10:43] and it actually served 676,063 tokens.
+[10:48] The API side publishes 2,500 concurrent requests.
+[10:53] Honest caveats.
+[10:55] First, the synthetic numbers are live API probes,
+[10:59] not official engine bench.
+[11:01] The official bench was not run
+[11:03] because it needs a server stop
+[11:05] and no official bench results should be treated
+[11:08] as verified until the owner runs that window.
+[11:11] Second, probes use greedy temperature zero
+[11:14] with thinking off and a 256 token cap.
+[11:18] Real traffic defaults to temperature one and high reasoning.
+[11:22] So the 50.8 real median includes thinking and sampling.
+[11:26] Third, my long prompts were synthetic repeated paragraphs.
+[11:30] Prompt content can change prompt reading rates.
+[11:33] Fourth, the rig is shared.
+[11:35] Power numbers come from earlier GPU only wall measurements.
+[11:39] The cache meter moves daily
+[11:41] and paid API throughput was not measured.
+[11:44] So do not claim local is faster
+[11:46] than DeepSeq's hosted endpoint.
+[11:49] I only measured this box.
+[11:51] Now the gap.
+[11:52] Official DeepSeq pricing fetched today, December 22nd,
+[11:56] says DeepSeq flash is served
+[11:58] by the same DeepSeq v4.1 flash 1214 checkpoint.
+[12:03] One million context, 384,000 max output
+[12:07] and 2,500 concurrent requests.
+[12:11] Off peak rates per million tokens.
+[12:13] Cache hit input three tenths of a cent.
+[12:15] Cache miss input 15 cents, output 60 cents.
+[12:19] Peak is exactly double.
+[12:21] So the same fresh tokens.
+[12:23] Cache hit input $1.27.
+[12:25] Cache miss input $4.11, output $1.27.
+[12:30] Total $6.65 off peak or $13.29 peak.
+[12:36] Electricity for the same 137.9 hours
+[12:40] using earlier measured GPU wall power for all eight cards
+[12:44] and stated 15 cents per kilowatt hour.
+[12:47] At about 300 watts idle, $6.20.
+[12:50] At 667 watts bench load, $13.79.
+[12:55] My live idle snapshot today was 346 watts GPU only,
+[13:00] which gives $7.16.
+[13:03] These are calculations, not invoices
+[13:05] and they are GPUs only, no CPU, RAM or fans.
+[13:10] The rig is shared.
+[13:11] Verdict, model gap zero
+[13:14] because it is literally the same checkpoint.
+[13:16] Local performance is solid.
+[13:18] 50.8 tokens per second median in real traffic.
+[13:22] 74.6 on structured decode.
+[13:25] 1,085 prompt reading at 8K.
+[13:28] Deep context up to 676,063 tokens.
+[13:33] But local is not cheaper.
+[13:35] Power sits in the same range as the API calculation.
+[13:39] What you buy locally is privacy, control and no meter.
+[13:43] What you give up is three slots
+[13:44] against 2,500 concurrent API requests.
+[13:48] Faster than the paid API, not measured, cheaper.
+[13:51] No, same model, yes, that is the gap.

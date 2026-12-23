@@ -1,0 +1,828 @@
+{
+  "captured_at_host": "2026-12-22 16:44:49 EST",
+  "captured_at_epoch": 1797975889.8886526,
+  "health": {
+    "status": "ok",
+    "max_context": 1048576,
+    "model": "dsv4-1214",
+    "max_text_file": 4194304,
+    "model_label": "DeepSeek V4.1 1214 · Maya-S",
+    "images": true,
+    "api_key": false,
+    "defaults": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "reasoning_effort": "high"
+    },
+    "videos": false,
+    "version": "1.2.35",
+    "mcp_tools": false,
+    "unloaded": false,
+    "history_thinking": false,
+    "ablate": {
+      "available": true,
+      "default": false,
+      "why": ""
+    }
+  },
+  "models": {
+    "object": "list",
+    "data": [
+      {
+        "id": "dsv4-1214",
+        "object": "model",
+        "status": {
+          "value": "loaded"
+        },
+        "meta": {
+          "n_ctx": 1048576
+        },
+        "context_length": 1048576,
+        "architecture": {
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        }
+      }
+    ]
+  },
+  "props_sanitized": {
+    "total_slots": 3,
+    "model_alias": "dsv4-1214",
+    "n_ctx": 1048576,
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "n_predict": -1
+    }
+  },
+  "status_sanitized": {
+    "busy": false,
+    "queued": 0,
+    "engine": {
+      "model": null,
+      "model_label": null,
+      "max_context": null,
+      "context": null,
+      "kv": null,
+      "kv_resident": null,
+      "expert_slots": null,
+      "cpu_experts": null,
+      "ram_experts": null,
+      "cpu_threads": null,
+      "maya_version": null,
+      "dspark": null,
+      "speculation": null
+    },
+    "live": {
+      "state": null,
+      "queued": null,
+      "active": null,
+      "writing": null,
+      "spec_off": null,
+      "phase": null
+    }
+  },
+  "version_file": "1.2.35",
+  "git_describe": "v1.2.35",
+  "git_rev": "48e7fc22",
+  "git_subject": "2026-12-20 23:24:12 +0000 release: bump version to 1.2.35 and update CHANGELOG",
+  "tags": {
+    "v1.2.19": {
+      "tag_object": "cac5afaa",
+      "commit": "f8cbd3e0",
+      "commit_full": "f8cbd3e0ba75bd661664dc146ea64ec5ea1017fb",
+      "commit_date": "2026-12-15",
+      "subject": "v1.2.19: GLM-5.3-Flash on Windows with several NVIDIA cards (#1696)"
+    },
+    "v1.2.21": {
+      "tag_object": "d568524d",
+      "commit": "e625ac9a",
+      "commit_full": "e625ac9a3438a1bc647d616028f574f738eb926e",
+      "commit_date": "2026-12-16",
+      "subject": "v1.2.21: AMD Radeon/HIP speed release for DeepSeek-V4.1-Flash"
+    },
+    "v1.2.22": {
+      "tag_object": "838933c4",
+      "commit": "223fb900",
+      "commit_full": "223fb900e78bd4bca0eb41e987428686c353c1ce",
+      "commit_date": "2026-12-17",
+      "subject": "Release v1.2.22: bump VERSION and add CHANGELOG entry"
+    },
+    "v1.2.35": {
+      "tag_object": "b3eea77e",
+      "commit": "48e7fc22",
+      "commit_full": "48e7fc22b7821641eaef1f323f15aa414a63a418",
+      "commit_date": "2026-12-20",
+      "subject": "release: bump version to 1.2.35 and update CHANGELOG"
+    }
+  },
+  "backups": [
+    {
+      "name": "pre-v1.2.0-20261205-121821",
+      "files": 28842,
+      "bytes": 6886734119
+    },
+    {
+      "name": "pre-v1.2.11-20261210-183840",
+      "files": 33,
+      "bytes": 223341565
+    },
+    {
+      "name": "pre-v1.2.12-20261211-153517",
+      "files": 24,
+      "bytes": 222555639
+    },
+    {
+      "name": "pre-v1.2.16-20261213-224818",
+      "files": 32,
+      "bytes": 443605548
+    },
+    {
+      "name": "pre-v1.2.19-20261215-150853",
+      "files": 42,
+      "bytes": 636412096
+    },
+    {
+      "name": "pre-v1.2.21-20261216-203321",
+      "files": 49,
+      "bytes": 721299400
+    },
+    {
+      "name": "pre-v1.2.22-20261217-200241",
+      "files": 55,
+      "bytes": 721842970
+    },
+    {
+      "name": "pre-v1.2.35-20261221-193127",
+      "files": 52,
+      "bytes": 722246867
+    }
+  ],
+  "backup_pointers": [
+    ".last-backup-v1.2.12",
+    ".last-backup-v1.2.16",
+    ".last-backup-v1.2.19",
+    ".last-backup-v1.2.21",
+    ".last-backup-v1.2.22",
+    ".last-backup-v1.2.35"
+  ],
+  "config_text": "{\n \"exe\": \"/home/owner/project-maya/build/maya-ds4\",\n \"args\": [\n  \"--pack\",\n  \"/home/owner/Maya-data/models/DeepSeek-V4.1-Flash-1214-Maya-GGUF/Maya-S/maya-ds4\",\n  \"--max-context\",\n  \"1048576\",\n  \"--tp\",\n  \"2\",\n  \"--dspark\",\n  \"on\",\n  \"--cpu-threads\",\n  \"28\",\n  \"--parallel\",\n  \"3\",\n  \"--ablate\",\n  \"/home/owner/Maya-data/models/refusal-directions/DeepSeek-V4.1-Flash-1214-refusal-direction.gguf\",\n  \"--ablate-default\",\n  \"off\"\n ],\n \"cwd\": \"/home/owner/project-maya\",\n \"tokenizer\": \"/home/owner/Maya-data/models/DeepSeek-V4.1-Flash-1214-Maya-GGUF/Maya-S/maya-ds4/tokenizer\",\n \"model_name\": \"dsv4-1214\",\n \"gpu\": [\n  0,\n  1,\n  2,\n  3,\n  4,\n  5,\n  6,\n  7\n ],\n \"sampling\": {\n  \"temperature\": 1.0,\n  \"top_p\": 1.0\n },\n \"reasoning_effort\": \"high\",\n \"lib_dirs\": [\n  \"/usr/local/cuda-12.4/lib64\",\n  \"/usr/local/cuda-12.4/targets/x86_64-linux/lib\"\n ],\n \"port\": 8090,\n \"host\": \"0.0.0.0\",\n \"log\": \"/home/owner/project-maya/maya-dsv4-1214.log\",\n \"installer\": {\n  \"family\": \"deepseek\",\n  \"models_dir\": \"/home/owner/Maya-data/models\",\n  \"quant\": \"DeepSeek-V4.1-Flash-1214\",\n  \"ds4_quant\": \"1214-maya-s\",\n  \"model_dir\": \"/home/owner/Maya-data/models/DeepSeek-V4.1-Flash-1214-Maya-GGUF/Maya-S\",\n  \"written\": \"2026-12-16 21:48\",\n  \"ablate\": \"loaded\",\n  \"speed_calibration\": {\n   \"date\": \"2026-12-16 21:48\",\n   \"version\": \"1.2.21\",\n   \"skipped\": \"chosen\",\n   \"kept\": \"dspark\"\n  },\n  \"as_set_up\": {\n   \"context\": 1048576,\n   \"gpus\": [\n    0,\n    1,\n    2,\n    3,\n    4,\n    5,\n    6,\n    7\n   ],\n   \"env\": {\n    \"DS4_TP_GGUF_UNEVEN\": \"1\"\n   },\n   \"ablate\": false,\n   \"images\": true,\n   \"reserve_mib\": null,\n   \"parallel\": 1,\n   \"draft\": \"dspark\",\n   \"tp\": 2,\n   \"mmap\": \"auto\",\n   \"prefill_chunk\": null,\n   \"cpu_threads\": 28,\n   \"prompt_lookup\": true,\n   \"dspark_conf\": null,\n   \"fast_prefill\": false\n  }\n },\n \"ablate\": {\n  \"file\": \"/home/owner/Maya-data/models/refusal-directions/DeepSeek-V4.1-Flash-1214-refusal-direction.gguf\",\n  \"model\": \"DeepSeek-V4.1-Flash-1214\",\n  \"fitted_on\": \"Ref-FP\"\n },\n \"env\": {\n  \"DS4_TP_GGUF_UNEVEN\": \"1\"\n }\n}",
+  "config": {
+    "exe": "/home/owner/project-maya/build/maya-ds4",
+    "args": [
+      "--pack",
+      "/home/owner/Maya-data/models/DeepSeek-V4.1-Flash-1214-Maya-GGUF/Maya-S/maya-ds4",
+      "--max-context",
+      "1048576",
+      "--tp",
+      "2",
+      "--dspark",
+      "on",
+      "--cpu-threads",
+      "28",
+      "--parallel",
+      "3",
+      "--ablate",
+      "/home/owner/Maya-data/models/refusal-directions/DeepSeek-V4.1-Flash-1214-refusal-direction.gguf",
+      "--ablate-default",
+      "off"
+    ],
+    "cwd": "/home/owner/project-maya",
+    "tokenizer": "/home/owner/Maya-data/models/DeepSeek-V4.1-Flash-1214-Maya-GGUF/Maya-S/maya-ds4/tokenizer",
+    "model_name": "dsv4-1214",
+    "gpu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 1.0
+    },
+    "reasoning_effort": "high",
+    "lib_dirs": [
+      "/usr/local/cuda-12.4/lib64",
+      "/usr/local/cuda-12.4/targets/x86_64-linux/lib"
+    ],
+    "port": 8090,
+    "host": "0.0.0.0",
+    "log": "/home/owner/project-maya/maya-dsv4-1214.log",
+    "installer": {
+      "family": "deepseek",
+      "models_dir": "/home/owner/Maya-data/models",
+      "quant": "DeepSeek-V4.1-Flash-1214",
+      "ds4_quant": "1214-maya-s",
+      "model_dir": "/home/owner/Maya-data/models/DeepSeek-V4.1-Flash-1214-Maya-GGUF/Maya-S",
+      "written": "2026-12-16 21:48",
+      "ablate": "loaded",
+      "speed_calibration": {
+        "date": "2026-12-16 21:48",
+        "version": "1.2.21",
+        "skipped": "chosen",
+        "kept": "dspark"
+      },
+      "as_set_up": {
+        "context": 1048576,
+        "gpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "env": {
+          "DS4_TP_GGUF_UNEVEN": "1"
+        },
+        "ablate": false,
+        "images": true,
+        "reserve_mib": null,
+        "parallel": 1,
+        "draft": "dspark",
+        "tp": 2,
+        "mmap": "auto",
+        "prefill_chunk": null,
+        "cpu_threads": 28,
+        "prompt_lookup": true,
+        "dspark_conf": null,
+        "fast_prefill": false
+      }
+    },
+    "ablate": {
+      "file": "/home/owner/Maya-data/models/refusal-directions/DeepSeek-V4.1-Flash-1214-refusal-direction.gguf",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "fitted_on": "Ref-FP"
+    },
+    "env": {
+      "DS4_TP_GGUF_UNEVEN": "1"
+    }
+  },
+  "config_stat": "2026-12-22 15:46:28.507154329 -0500 2055",
+  "processes": [
+    "3153731       1       58:22 .venv/bin/python maya.py --yes --backend cuda --port 8090 --config /home/owner/project-maya/maya-dsv4-1214.json",
+    "3153904 3153731       58:21 /home/owner/project-maya/.venv/bin/python /home/owner/project-maya/serve/server.py --engine maya --config /home/owner/project-maya/maya-dsv4-1214.json --port 8090 --parent-pipe",
+    "3153910 3153904       58:20 /home/owner/project-maya/build/maya-ds4 --serve --pack /home/owner/Maya-data/models/DeepSeek-V4.1-Flash-1214-Maya-GGUF/Maya-S/maya-ds4 --max-context 1048576 --tp 2 --dspark on --cpu-threads 28 --parallel 3 --ablate /home/owner/Maya-data/models/refusal-directions/DeepSeek-V4.1-Flash-1214-refusal-direction.gguf --ablate-default off --layer-split auto"
+  ],
+  "nvidia_smi_rows": [
+    "0, Tesla V100-PCIE-32GB, 31992 MiB, 32768 MiB, 42.85 W, 0 %, 42",
+    "1, Tesla V100-PCIE-32GB, 32048 MiB, 32768 MiB, 39.55 W, 0 %, 41",
+    "2, Tesla V100-PCIE-32GB, 31990 MiB, 32768 MiB, 42.66 W, 0 %, 41",
+    "3, Tesla V100-PCIE-16GB, 15656 MiB, 16384 MiB, 43.30 W, 0 %, 38",
+    "4, Tesla V100-PCIE-16GB, 15340 MiB, 16384 MiB, 43.91 W, 0 %, 38",
+    "5, Tesla V100-PCIE-16GB, 15310 MiB, 16384 MiB, 46.36 W, 0 %, 40",
+    "6, Tesla V100-PCIE-16GB, 15698 MiB, 16384 MiB, 44.46 W, 0 %, 36",
+    "7, Tesla V100-PCIE-16GB, 14444 MiB, 16384 MiB, 43.00 W, 0 %, 38"
+  ],
+  "nvidia_smi_raw": "0, Tesla V100-PCIE-32GB, 31992 MiB, 32768 MiB, 42.85 W, 0 %, 42\n1, Tesla V100-PCIE-32GB, 32048 MiB, 32768 MiB, 39.55 W, 0 %, 41\n2, Tesla V100-PCIE-32GB, 31990 MiB, 32768 MiB, 42.66 W, 0 %, 41\n3, Tesla V100-PCIE-16GB, 15656 MiB, 16384 MiB, 43.30 W, 0 %, 38\n4, Tesla V100-PCIE-16GB, 15340 MiB, 16384 MiB, 43.91 W, 0 %, 38\n5, Tesla V100-PCIE-16GB, 15310 MiB, 16384 MiB, 46.36 W, 0 %, 40\n6, Tesla V100-PCIE-16GB, 15698 MiB, 16384 MiB, 44.46 W, 0 %, 36\n7, Tesla V100-PCIE-16GB, 14444 MiB, 16384 MiB, 43.00 W, 0 %, 38",
+  "nvidia_smi_text": "Tue Dec 22 16:44:50 2026       \n+---------------------------------------------------------------------------------------+\n| NVIDIA-SMI 535.309.01             Driver Version: 535.309.01   CUDA Version: 12.2     |\n|-----------------------------------------+----------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id        Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |         Memory-Usage | GPU-Util  Compute M. |\n|                                         |                      |               MIG M. |\n|=========================================+======================+======================|\n|   0  Tesla V100-PCIE-32GB           Off | 00000000:04:00.0 Off |                  Off |\n| N/A   42C    P0              42W / 250W |  31992MiB / 32768MiB |      0%      Default |\n|                                         |                      |                  N/A |\n+-----------------------------------------+----------------------+----------------------+\n|   1  Tesla V100-PCIE-32GB           Off | 00000000:05:00.0 Off |                  Off |\n| N/A   41C    P0              39W / 250W |  32048MiB / 32768MiB |      0%      Default |\n|                                         |                      |                  N/A |\n+-----------------------------------------+----------------------+----------------------+\n|   2  Tesla V100-PCIE-32GB           Off | 00000000:08:00.0 Off |                    0 |\n| N/A   41C    P0              42W / 250W |  31990MiB / 32768MiB |      0%      Default |\n|                                         |                      |                  N/A |\n+-----------------------------------------+----------------------+----------------------+\n|   3  Tesla V100-PCIE-16GB           Off | 00000000:09:00.0 Off |                    0 |\n| N/A   38C    P0              43W / 250W |  15656MiB / 16384MiB |      0%      Default |\n|                                         |                      |                  N/A |\n+-----------------------------------------+----------------------+----------------------+\n|   4  Tesla V100-PCIE-16GB           Off | 00000000:83:00.0 Off |                    0 |\n| N/A   38C    P0              43W / 250W |  15340MiB / 16384MiB |      0%      Default |\n|                                         |                      |                  N/A |\n+-----------------------------------------+----------------------+----------------------+\n|   5  Tesla V100-PCIE-16GB           Off | 00000000:84:00.0 Off |                    0 |\n| N/A   40C    P0              46W / 250W |  15310MiB / 16384MiB |      0%      Default |\n|                                         |                      |                  N/A |\n+-----------------------------------------+----------------------+----------------------+\n|   6  Tesla V100-PCIE-16GB           Off | 00000000:87:00.0 Off |                    0 |\n| N/A   36C    P0              44W / 250W |  15698MiB / 16384MiB |      0%      Default |\n|                                         |                      |                  N/A |\n+-----------------------------------------+----------------------+----------------------+\n|   7  Tesla V100-PCIE-16GB           Off | 00000000:88:00.0 Off |                    0 |\n| N/A   38C    P0              42W / 250W |  14444MiB / 16384MiB |      0%      Default |\n|                                         |                      |                  N/A |\n+-----------------------------------------+----------------------+----------------------+\n                                                                                         \n+---------------------------------------------------------------------------------------+\n| Processes:                                                                            |\n|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |\n|        ID   ID                                                             Usage      |\n|=======================================================================================|\n|    0   N/A  N/A   3153910      C   ...rfieldd/project-maya/build/maya-ds4    31954MiB |\n|    1   N/A  N/A   3153910      C   ...rfieldd/project-maya/build/maya-ds4    32010MiB |\n|    2   N/A  N/A   3153910      C   ...rfieldd/project-maya/build/maya-ds4    31952MiB |\n|    3   N/A  N/A   3153910      C   ...rfieldd/project-maya/build/maya-ds4    15618MiB |\n|    4   N/A  N/A   3153910      C   ...rfieldd/project-maya/build/maya-ds4    15302MiB |\n|    5   N/A  N/A   3153910      C   ...rfieldd/project-maya/build/maya-ds4    15272MiB |\n|    6   N/A  N/A   3153910      C   ...rfieldd/project-maya/build/maya-ds4    15660MiB |\n|    7   N/A  N/A   3153910      C   ...rfieldd/project-maya/build/maya-ds4    14406MiB |\n+---------------------------------------------------------------------------------------+\n",
+  "nvidia_smi_compute_apps": [
+    "3153910, /home/owner/project-maya/build/maya-ds4, 31954 MiB",
+    "3153910, /home/owner/project-maya/build/maya-ds4, 32010 MiB",
+    "3153910, /home/owner/project-maya/build/maya-ds4, 31952 MiB",
+    "3153910, /home/owner/project-maya/build/maya-ds4, 15618 MiB",
+    "3153910, /home/owner/project-maya/build/maya-ds4, 15302 MiB",
+    "3153910, /home/owner/project-maya/build/maya-ds4, 15272 MiB",
+    "3153910, /home/owner/project-maya/build/maya-ds4, 15660 MiB",
+    "3153910, /home/owner/project-maya/build/maya-ds4, 14406 MiB"
+  ],
+  "free_h": "total        used        free      shared  buff/cache   available\nMem:           503Gi        23Gi       285Gi        12Gi       194Gi       461Gi\nSwap:          2.0Gi       0.0Ki       2.0Gi",
+  "swap_show": "NAME      TYPE SIZE USED PRIO\n/swapfile file   2G  12K   -2",
+  "disk_root": "/dev/sda2        12T  5.0T  5.9T  47% /",
+  "cpu_summary": "Model name:                              Intel(R) Xeon(R) CPU E5-2680 v4 @ 2.40GHz\nThread(s) per core:                      2\nCore(s) per socket:                      14\nSocket(s):                               2",
+  "token_savings": {
+    "cfg_key": "maya-dsv4-1214.json",
+    "model": "dsv4-1214",
+    "quant": "Maya-S",
+    "since_epoch": 1797479579.6127422,
+    "bands": {
+      "base": {
+        "input": 27372011,
+        "cached": 423263396,
+        "output": 2117694,
+        "requests": 1655
+      },
+      "peak": {
+        "input": 0,
+        "cached": 0,
+        "output": 0,
+        "requests": 0
+      }
+    },
+    "daily_rows": {
+      "2026-12-16": {
+        "api\tdsv4-1214\tcurl": [
+          36,
+          0,
+          18,
+          1
+        ]
+      },
+      "2026-12-17": {
+        "api\tdsv4-1214\tcurl": [
+          36,
+          0,
+          19,
+          1
+        ],
+        "api\tdsv4-1214\topencode": [
+          25988382,
+          25155059,
+          154292,
+          142
+        ]
+      },
+      "2026-12-19": {
+        "web\tdsv4-1214\t": [
+          79,
+          30,
+          111,
+          2
+        ],
+        "api\tdsv4-1214\topencode": [
+          28755191,
+          11603649,
+          343799,
+          209
+        ]
+      },
+      "2026-12-20": {
+        "api\tdsv4-1214\topencode": [
+          152365877,
+          145612241,
+          558972,
+          425
+        ],
+        "api\tdsv4-1214\tPython-urllib": [
+          66611,
+          0,
+          3652,
+          13
+        ]
+      },
+      "2026-12-21": {
+        "api\tdsv4-1214\topencode": [
+          233286814,
+          231615439,
+          919854,
+          754
+        ],
+        "api\tdsv4-1214\tcurl": [
+          65,
+          0,
+          1044,
+          2
+        ],
+        "api\tdsv4-1214\tPython-urllib": [
+          110369,
+          218,
+          54934,
+          33
+        ]
+      },
+      "2026-12-22": {
+        "api\tdsv4-1214\topencode": [
+          10059791,
+          9275810,
+          56999,
+          33
+        ],
+        "api\tdsv4-1214\tPython-urllib": [
+          2156,
+          950,
+          24000,
+          40
+        ]
+      }
+    },
+    "daily_row_count": 6,
+    "prices": {}
+  },
+  "server_log": {
+    "path": "/home/owner/dsv4-1214-server.log",
+    "line_count": 16425,
+    "done_lines": 558,
+    "parsed": 557,
+    "unmatched_samples": [
+      "21:39:26 [maya] done: 0 tokens in 269 s (0.0 tok/s) (disconnect, cancel=True)"
+    ],
+    "tokens_total": 683076,
+    "decode_tok_s_median": 50.8,
+    "decode_p10": 39.0,
+    "decode_p90": 71.5,
+    "decode_min": 1.4,
+    "decode_max": 97.2,
+    "token_weighted_tok_s": 39.21,
+    "median_answer_tokens": 600,
+    "median_answer_seconds": 17.0,
+    "cache_median_pct": 100.0,
+    "cache_min_pct": 99.5,
+    "cache_max_pct": 100.0,
+    "reasons": {
+      "stop, cancel=False": 495,
+      "length, cancel=False": 62
+    },
+    "ready_count": 4,
+    "ready_lines": [
+      "ready: http://127.0.0.1:8090/v1  (OpenAI: /v1/chat/completions, /v1/responses, Anthropic: /v1/messages, context 1048576 tokens, images on)",
+      "ready: http://127.0.0.1:8090/v1  (OpenAI: /v1/chat/completions, /v1/responses, Anthropic: /v1/messages, context 1048576 tokens, images on)",
+      "ready: http://127.0.0.1:8090/v1  (OpenAI: /v1/chat/completions, /v1/responses, Anthropic: /v1/messages, context 1048576 tokens, images on)",
+      "ready: http://127.0.0.1:8090/v1  (OpenAI: /v1/chat/completions, /v1/responses, Anthropic: /v1/messages, context 1048576 tokens, images on)"
+    ],
+    "parallel_lines": [
+      "19:46:22 [maya] 2 conversations at once (--parallel)",
+      "15:50:29 [maya] 3 conversations at once (--parallel)"
+    ],
+    "still_starting_max_s": 220,
+    "still_starting_count": 44,
+    "engine_wait_max_s": 272,
+    "engine_wait_count": 14,
+    "engine_waits_list": [
+      18,
+      16,
+      272,
+      5,
+      269,
+      89,
+      19,
+      19,
+      20,
+      18,
+      18,
+      20,
+      25,
+      25
+    ],
+    "warning_wait_max_s": 253,
+    "warning_wait_count": 6,
+    "warning_place_values": [
+      1
+    ],
+    "cancel_lines": [
+      "21:39:26 [maya] done: 0 tokens in 269 s (0.0 tok/s) (disconnect, cancel=True)"
+    ],
+    "current_run_done_count": 52,
+    "current_run_decode_median": 44.45,
+    "current_run_decode_p10": 22.0,
+    "current_run_decode_p90": 66.2,
+    "current_run_tokens": 67123,
+    "raw_done_samples": [
+      "22:53:17 [maya] done: 18 tokens in 2 s (33.0 tok/s) (stop, cancel=False), expert cache 99.5% hit",
+      "20:19:21 [maya] done: 19 tokens in 2 s (45.9 tok/s) (stop, cancel=False), expert cache 99.7% hit",
+      "20:20:53 [maya] done: 834 tokens in 19 s (51.0 tok/s) (stop, cancel=False), expert cache 100.0% hit",
+      "20:22:09 [maya] done: 2035 tokens in 76 s (39.0 tok/s) (stop, cancel=False), expert cache 99.9% hit"
+    ],
+    "raw_done_latest": [
+      "16:44:33 [maya] done: 7204 tokens in 122 s (61.2 tok/s) (stop, cancel=False), expert cache 100.0% hit",
+      "16:44:38 [maya] done: 140 tokens in 2 s (71.5 tok/s) (stop, cancel=False), expert cache 99.8% hit",
+      "16:44:45 [maya] done: 251 tokens in 4 s (73.9 tok/s) (stop, cancel=False), expert cache 99.9% hit",
+      "16:44:48 [maya] done: 119 tokens in 2 s (88.3 tok/s) (stop, cancel=False), expert cache 99.9% hit"
+    ],
+    "raw_startup_samples": [
+      "15:48:49 [maya] still starting (140 s) - please wait ...",
+      "15:49:09 [maya] still starting (160 s) - please wait ...",
+      "15:49:29 [maya] still starting (180 s) - please wait ...",
+      "15:49:49 [maya] still starting (200 s) - please wait ...",
+      "15:50:09 [maya] still starting (220 s) - please wait ...",
+      "15:50:29 [maya] images: the model's vision tower runs in the engine (GPU 0: none between pictures, ~318 MiB while one is read, lent by the prompt buffers), up to 1024 tokens a picture",
+      "15:50:29 [maya] the engine's places: 1 -> 3 (0 in use)",
+      "15:50:29 [maya] 3 conversations at once (--parallel)",
+      "15:50:29 [maya] thinking level when a request names none: high",
+      "15:50:29 [maya] thinking budget: 32768 tokens (then the answer)",
+      "15:50:29 [maya] model management: on (/models/load, /models/unload, /models/sse)",
+      "ready: http://127.0.0.1:8090/v1  (OpenAI: /v1/chat/completions, /v1/responses, Anthropic: /v1/messages, context 1048576 tokens, images on)"
+    ]
+  },
+  "engine_log": {
+    "path": "/home/owner/project-maya/maya-dsv4-1214.log",
+    "line_count": 74562,
+    "load_starts": 6,
+    "segments": [
+      {
+        "segment": 1,
+        "lines_start": 2,
+        "lines_end": 94,
+        "request_summaries": 0,
+        "unmatched_request_samples": []
+      },
+      {
+        "segment": 2,
+        "lines_start": 95,
+        "lines_end": 4835,
+        "request_summaries": 0,
+        "unmatched_request_samples": []
+      },
+      {
+        "segment": 3,
+        "lines_start": 4836,
+        "lines_end": 47572,
+        "request_summaries": 0,
+        "unmatched_request_samples": []
+      },
+      {
+        "segment": 4,
+        "lines_start": 47573,
+        "lines_end": 61179,
+        "request_summaries": 457,
+        "unmatched_request_samples": [],
+        "first_req_id": 1,
+        "last_req_id": 457,
+        "prompt_total": 119708784,
+        "reused_total": 119036034,
+        "reuse_pct": 99.44,
+        "read_total": 672750,
+        "generated_total": 530536,
+        "decode_median": 49.6,
+        "decode_p10": 38.08,
+        "decode_p90": 70.71,
+        "decode_min": 5.48,
+        "decode_max": 99.92,
+        "drafts_kept": 313555,
+        "drafts_drawn": 449105,
+        "draft_pct": 69.82,
+        "dspark_pairs": 457,
+        "dspark_kept": 286662,
+        "dspark_drawn": 410063,
+        "dspark_pct": 69.91,
+        "max_prompt": 631513,
+        "max_prompt_req": 456,
+        "max_prompt_line": "maya ds4 serve: request 456: prompt 631513 tokens = 630775 reused + 738 read in 2939 ms (251.1 tok/s), 1305 generated in 28181 ms (46.31 tok/s, 0 conversations running; drafts 785 of 1025 kept, DSpark 735 of 946)",
+        "requests_ge_100k": 347,
+        "requests_ge_512k": 71,
+        "last_request": "maya ds4 serve: request 457: prompt 592 tokens = 0 reused + 592 read in 1336 ms (443.1 tok/s), 50 generated in 902 ms (55.42 tok/s, 0 conversations running; drafts 31 of 42 kept, DSpark 31 of 42)",
+        "last_request_id": 457,
+        "last_prompt": 592,
+        "last_generated": 50,
+        "last_tg": 55.42,
+        "pp_median_read_gt500": 413.6,
+        "pp_p10_read_gt500": 181.1,
+        "pp_p90_read_gt500": 750.6,
+        "sample_recent_big": [
+          {
+            "req": 456,
+            "prompt": 631513,
+            "reused": 630775,
+            "read": 738,
+            "read_ms": 2939,
+            "pp": 251.1,
+            "gen": 1305,
+            "gen_ms": 28181,
+            "tg": 46.31,
+            "conversations": 0,
+            "kept": 785,
+            "drawn": 1025,
+            "dspark_kept": 735,
+            "dspark_drawn": 946,
+            "line_no": 61172,
+            "raw": "maya ds4 serve: request 456: prompt 631513 tokens = 630775 reused + 738 read in 2939 ms (251.1 tok/s), 1305 generated in 28181 ms (46.31 tok/s, 0 conversations running; drafts 785 of 1025 kept, DSpark 735 of 946)"
+          },
+          {
+            "req": 455,
+            "prompt": 630357,
+            "reused": 630319,
+            "read": 38,
+            "read_ms": 775,
+            "pp": 49.0,
+            "gen": 418,
+            "gen_ms": 7442,
+            "tg": 56.17,
+            "conversations": 0,
+            "kept": 310,
+            "drawn": 406,
+            "dspark_kept": 242,
+            "dspark_drawn": 281,
+            "line_no": 61139,
+            "raw": "maya ds4 serve: request 455: prompt 630357 tokens = 630319 reused + 38 read in 775 ms (49.0 tok/s), 418 generated in 7442 ms (56.17 tok/s, 0 conversations running; drafts 310 of 406 kept, DSpark 242 of 281)"
+          },
+          {
+            "req": 454,
+            "prompt": 629569,
+            "reused": 628726,
+            "read": 843,
+            "read_ms": 3347,
+            "pp": 251.8,
+            "gen": 750,
+            "gen_ms": 11409,
+            "tg": 65.74,
+            "conversations": 0,
+            "kept": 612,
+            "drawn": 749,
+            "dspark_kept": 240,
+            "dspark_drawn": 292,
+            "line_no": 61128,
+            "raw": "maya ds4 serve: request 454: prompt 629569 tokens = 628726 reused + 843 read in 3347 ms (251.8 tok/s), 750 generated in 11409 ms (65.74 tok/s, 0 conversations running; drafts 612 of 749 kept, DSpark 240 of 292)"
+          }
+        ]
+      },
+      {
+        "segment": 5,
+        "lines_start": 61180,
+        "lines_end": 72176,
+        "request_summaries": 362,
+        "unmatched_request_samples": [],
+        "first_req_id": 1,
+        "last_req_id": 361,
+        "prompt_total": 113734586,
+        "reused_total": 112579886,
+        "reuse_pct": 98.98,
+        "read_total": 1154700,
+        "generated_total": 461624,
+        "decode_median": 52.27,
+        "decode_p10": 39.87,
+        "decode_p90": 71.34,
+        "decode_min": 9.87,
+        "decode_max": 88.37,
+        "drafts_kept": 290016,
+        "drafts_drawn": 389645,
+        "draft_pct": 74.43,
+        "dspark_pairs": 362,
+        "dspark_kept": 268434,
+        "dspark_drawn": 357918,
+        "dspark_pct": 75.0,
+        "max_prompt": 648242,
+        "max_prompt_req": 341,
+        "max_prompt_line": "maya ds4 serve: request 341: prompt 648242 tokens = 648223 reused + 19 read in 315 ms (60.3 tok/s), 1809 generated in 33314 ms (54.30 tok/s, 0 conversations running; drafts 1218 of 1563 kept, DSpark 1135 of 1414)",
+        "requests_ge_100k": 286,
+        "requests_ge_512k": 83,
+        "last_request": "maya ds4 serve: request 361: prompt 55 tokens = 0 reused + 55 read in 423 ms (130.0 tok/s), 600 generated in 21445 ms (27.98 tok/s, 0 conversations running; drafts 191 of 252 kept, DSpark 190 of 248)",
+        "last_request_id": 361,
+        "last_prompt": 55,
+        "last_generated": 600,
+        "last_tg": 27.98,
+        "pp_median_read_gt500": 463.0,
+        "pp_p10_read_gt500": 200.5,
+        "pp_p90_read_gt500": 1017.2,
+        "sample_recent_big": [
+          {
+            "req": 341,
+            "prompt": 648242,
+            "reused": 648223,
+            "read": 19,
+            "read_ms": 315,
+            "pp": 60.3,
+            "gen": 1809,
+            "gen_ms": 33314,
+            "tg": 54.3,
+            "conversations": 0,
+            "kept": 1218,
+            "drawn": 1563,
+            "dspark_kept": 1135,
+            "dspark_drawn": 1414,
+            "line_no": 71701,
+            "raw": "maya ds4 serve: request 341: prompt 648242 tokens = 648223 reused + 19 read in 315 ms (60.3 tok/s), 1809 generated in 33314 ms (54.30 tok/s, 0 conversations running; drafts 1218 of 1563 kept, DSpark 1135 of 1414)"
+          },
+          {
+            "req": 340,
+            "prompt": 646951,
+            "reused": 646783,
+            "read": 168,
+            "read_ms": 1711,
+            "pp": 98.2,
+            "gen": 1272,
+            "gen_ms": 25053,
+            "tg": 50.77,
+            "conversations": 0,
+            "kept": 800,
+            "drawn": 1085,
+            "dspark_kept": 647,
+            "dspark_drawn": 868,
+            "line_no": 71665,
+            "raw": "maya ds4 serve: request 340: prompt 646951 tokens = 646783 reused + 168 read in 1711 ms (98.2 tok/s), 1272 generated in 25053 ms (50.77 tok/s, 0 conversations running; drafts 800 of 1085 kept, DSpark 647 of 868)"
+          },
+          {
+            "req": 339,
+            "prompt": 646214,
+            "reused": 646049,
+            "read": 165,
+            "read_ms": 1741,
+            "pp": 94.7,
+            "gen": 569,
+            "gen_ms": 13803,
+            "tg": 41.22,
+            "conversations": 0,
+            "kept": 299,
+            "drawn": 520,
+            "dspark_kept": 273,
+            "dspark_drawn": 467,
+            "line_no": 71636,
+            "raw": "maya ds4 serve: request 339: prompt 646214 tokens = 646049 reused + 165 read in 1741 ms (94.7 tok/s), 569 generated in 13803 ms (41.22 tok/s, 0 conversations running; drafts 299 of 520 kept, DSpark 273 of 467)"
+          }
+        ]
+      },
+      {
+        "segment": 6,
+        "lines_start": 72177,
+        "lines_end": 74562,
+        "request_summaries": 52,
+        "unmatched_request_samples": [],
+        "first_req_id": 1,
+        "last_req_id": 52,
+        "prompt_total": 10060354,
+        "reused_total": 9276497,
+        "reuse_pct": 92.21,
+        "read_total": 783857,
+        "generated_total": 67123,
+        "decode_median": 44.42,
+        "decode_p10": 22.04,
+        "decode_p90": 66.2,
+        "decode_min": 1.4,
+        "decode_max": 88.25,
+        "drafts_kept": 37782,
+        "drafts_drawn": 52060,
+        "draft_pct": 72.57,
+        "dspark_pairs": 52,
+        "dspark_kept": 33079,
+        "dspark_drawn": 46182,
+        "dspark_pct": 71.63,
+        "max_prompt": 676063,
+        "max_prompt_req": 32,
+        "max_prompt_line": "maya ds4 serve: request 32: prompt 676063 tokens = 675715 reused + 348 read in 3585 ms (97.1 tok/s), 2577 generated in 38926 ms (66.20 tok/s, 0 conversations running; drafts 2043 of 2304 kept, DSpark 513 of 737)",
+        "requests_ge_100k": 24,
+        "requests_ge_512k": 12,
+        "last_request": "maya ds4 serve: request 52: prompt 157702 tokens = 157662 reused + 40 read in 381 ms (105.1 tok/s), 119 generated in 1348 ms (88.25 tok/s, 0 conversations running; drafts 99 of 99 kept, DSpark 99 of 99)",
+        "last_request_id": 52,
+        "last_prompt": 157702,
+        "last_generated": 119,
+        "last_tg": 88.25,
+        "pp_median_read_gt500": 876.5,
+        "pp_p10_read_gt500": 166.2,
+        "pp_p90_read_gt500": 1178.1,
+        "sample_recent_big": [
+          {
+            "req": 52,
+            "prompt": 157702,
+            "reused": 157662,
+            "read": 40,
+            "read_ms": 381,
+            "pp": 105.1,
+            "gen": 119,
+            "gen_ms": 1348,
+            "tg": 88.25,
+            "conversations": 0,
+            "kept": 99,
+            "drawn": 99,
+            "dspark_kept": 99,
+            "dspark_drawn": 99,
+            "line_no": 74561,
+            "raw": "maya ds4 serve: request 52: prompt 157702 tokens = 157662 reused + 40 read in 381 ms (105.1 tok/s), 119 generated in 1348 ms (88.25 tok/s, 0 conversations running; drafts 99 of 99 kept, DSpark 99 of 99)"
+          },
+          {
+            "req": 51,
+            "prompt": 157412,
+            "reused": 157321,
+            "read": 91,
+            "read_ms": 826,
+            "pp": 110.1,
+            "gen": 251,
+            "gen_ms": 3397,
+            "tg": 73.89,
+            "conversations": 0,
+            "kept": 195,
+            "drawn": 219,
+            "dspark_kept": 195,
+            "dspark_drawn": 214,
+            "line_no": 74557,
+            "raw": "maya ds4 serve: request 51: prompt 157412 tokens = 157321 reused + 91 read in 826 ms (110.1 tok/s), 251 generated in 3397 ms (73.89 tok/s, 0 conversations running; drafts 195 of 219 kept, DSpark 195 of 214)"
+          },
+          {
+            "req": 50,
+            "prompt": 157181,
+            "reused": 157141,
+            "read": 40,
+            "read_ms": 395,
+            "pp": 101.2,
+            "gen": 140,
+            "gen_ms": 1958,
+            "tg": 71.49,
+            "conversations": 0,
+            "kept": 108,
+            "drawn": 121,
+            "dspark_kept": 108,
+            "dspark_drawn": 121,
+            "line_no": 74550,
+            "raw": "maya ds4 serve: request 50: prompt 157181 tokens = 157141 reused + 40 read in 395 ms (101.2 tok/s), 140 generated in 1958 ms (71.49 tok/s, 0 conversations running; drafts 108 of 121 kept, DSpark 108 of 121)"
+          }
+        ]
+      }
+    ],
+    "raw_req_unmatched_total": 0
+  },
+  "engine_ready_banners": [
+    "ready: http://127.0.0.1:8090/v1  (OpenAI: /v1/chat/completions, /v1/responses, Anthropic: /v1/messages, context 1048576 tokens, images on)",
+    "ready: http://127.0.0.1:8090/v1  (OpenAI: /v1/chat/completions, /v1/responses, Anthropic: /v1/messages, context 1048576 tokens, images on)",
+    "ready: http://127.0.0.1:8090/v1  (OpenAI: /v1/chat/completions, /v1/responses, Anthropic: /v1/messages, context 1048576 tokens, images on)",
+    "ready: http://127.0.0.1:8090/v1  (OpenAI: /v1/chat/completions, /v1/responses, Anthropic: /v1/messages, context 1048576 tokens, images on)",
+    "ready: http://127.0.0.1:8090/v1  (OpenAI: /v1/chat/completions, /v1/responses, Anthropic: /v1/messages, context 1048576 tokens, images on)"
+  ]
+}

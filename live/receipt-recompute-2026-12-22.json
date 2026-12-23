@@ -1,0 +1,172 @@
+{
+  "captured_at_host": "2026-12-22 16:44:49 EST",
+  "since_epoch": 1797479579.6127422,
+  "since_local_note": "epoch stored in meter models['maya-dsv4-1214.json']['since']; Dec-16 install night",
+  "elapsed_days": 5.74,
+  "elapsed_hours": 137.9,
+  "requests": 1655,
+  "uncached_input_cache_miss": 27372011,
+  "cached_input_cache_hit": 423263396,
+  "prompt_total": 450635407,
+  "cached_pct": 93.93,
+  "output": 2117694,
+  "avg_prompt_per_request": 272287.3,
+  "avg_output_per_request": 1279.6,
+  "peak_bands_nonzero": false,
+  "peak_bands": {
+    "input": 0,
+    "cached": 0,
+    "output": 0,
+    "requests": 0
+  },
+  "rates_usd_per_mtok": {
+    "off_peak": {
+      "hit": 0.003,
+      "miss": 0.15,
+      "out": 0.6
+    },
+    "peak": {
+      "hit": 0.006,
+      "miss": 0.3,
+      "out": 1.2
+    }
+  },
+  "api_bill_off_peak": {
+    "hit_usd": 1.2698,
+    "miss_usd": 4.1058,
+    "output_usd": 1.2706,
+    "total_usd": 6.6462,
+    "total_usd_2dp": 6.65
+  },
+  "api_bill_peak": {
+    "hit_usd": 2.5396,
+    "miss_usd": 8.2116,
+    "output_usd": 2.5412,
+    "total_usd": 13.2924,
+    "total_usd_2dp": 13.29
+  },
+  "electricity": {
+    "idle_300w_usd": 6.2039,
+    "bench_667w_usd": 13.7933,
+    "idle_300w_usd_2dp": 6.2,
+    "bench_667w_usd_2dp": 13.79,
+    "live_idle_snapshot_w_gpus_only": 346.09,
+    "live_idle_snapshot_usd": 7.157,
+    "live_idle_snapshot_usd_2dp": 7.16
+  },
+  "power_basis": {
+    "bench_w": 667,
+    "idle_w": 300,
+    "usd_per_kwh": 0.15,
+    "source": "06-benchmarks/video-04/RESULTS.md (measured 8-card mixed rig, GPUs-only wall power) + ep-4/research stated $0.15/kWh",
+    "honesty": "GPUs-only; excludes host CPU/RAM/fans; rig shared for other channel work; range not invoice"
+  },
+  "daily_aggregated": [
+    {
+      "day": "2026-12-16",
+      "requests": 1,
+      "prompt": 36,
+      "cached": 0,
+      "uncached": 36,
+      "cached_pct": 0.0,
+      "output": 18,
+      "clients": [
+        "curl"
+      ]
+    },
+    {
+      "day": "2026-12-17",
+      "requests": 143,
+      "prompt": 25988418,
+      "cached": 25155059,
+      "uncached": 833359,
+      "cached_pct": 96.79,
+      "output": 154311,
+      "clients": [
+        "curl",
+        "opencode"
+      ]
+    },
+    {
+      "day": "2026-12-19",
+      "requests": 211,
+      "prompt": 28755270,
+      "cached": 11603679,
+      "uncached": 17151591,
+      "cached_pct": 40.35,
+      "output": 343910,
+      "clients": [
+        "web",
+        "opencode"
+      ]
+    },
+    {
+      "day": "2026-12-20",
+      "requests": 438,
+      "prompt": 152432488,
+      "cached": 145612241,
+      "uncached": 6820247,
+      "cached_pct": 95.53,
+      "output": 562624,
+      "clients": [
+        "opencode",
+        "Python-urllib"
+      ]
+    },
+    {
+      "day": "2026-12-21",
+      "requests": 789,
+      "prompt": 233397248,
+      "cached": 231615657,
+      "uncached": 1781591,
+      "cached_pct": 99.24,
+      "output": 975832,
+      "clients": [
+        "opencode",
+        "curl",
+        "Python-urllib"
+      ]
+    },
+    {
+      "day": "2026-12-22",
+      "requests": 73,
+      "prompt": 10061947,
+      "cached": 9276760,
+      "uncached": 785187,
+      "cached_pct": 92.2,
+      "output": 80999,
+      "clients": [
+        "opencode",
+        "Python-urllib"
+      ]
+    }
+  ],
+  "daily_sum_requests": 1655,
+  "daily_sum_prompt": 450635407,
+  "daily_sum_cached": 423263396,
+  "daily_sum_output": 2117694,
+  "concurrency_local_slots": 3,
+  "concurrency_api_limit": 2500,
+  "model_identity": {
+    "local_load_name": "dsv4-1214",
+    "local_model_label": "DeepSeek V4.1 1214 · Maya-S",
+    "hq_engine": "1.2.35",
+    "official_model_id": "deepseek-flash",
+    "official_model_version": "DeepSeek-V4.1-Flash-1214",
+    "official_pricing_url": "https://api-docs.deepseek.com/quick_start/pricing",
+    "official_rate_limit_url": "https://api-docs.deepseek.com/quick_start/rate_limit"
+  },
+  "gap_summary": {
+    "model_gap": 0,
+    "off_peak_api_usd": 6.65,
+    "peak_api_usd": 13.29,
+    "idle_power_usd": 6.2,
+    "bench_power_usd": 13.79,
+    "live_idle_snapshot_w": 346.09,
+    "live_idle_snapshot_usd": 7.16,
+    "local_cheaper": false,
+    "concurrency_ratio": "3 local slots vs 2500 published API concurrency",
+    "note": "Calculations, not invoices; local power range brackets the API bill."
+  },
+  "epoch_iso_utc": "2026-12-22T21:44:49.888653+00:00"
+}

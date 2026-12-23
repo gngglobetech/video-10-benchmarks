@@ -1,0 +1,14 @@
+{
+  "source": "render-transcript-ep10.json",
+  "whisper_segments": 234,
+  "cues": 234,
+  "video_duration_s": 835.5,
+  "transcript_duration_s": 835.496,
+  "srt_end_s": 835.5,
+  "coverage_s": 835.5,
+  "coverage_pct": 100.0,
+  "gaps": 0,
+  "overlaps": 0,
+  "max_lines_per_cue": 2,
+  "srt_path": "repo\\05-exports\\video-10-draft-v1.srt"
+}

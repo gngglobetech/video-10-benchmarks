@@ -1,0 +1,65 @@
+ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers
+  built with gcc 14 (Debian 14.2.0-19)
+  configuration: --prefix=/usr --extra-version=0+deb13u1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      59. 39.100 / 59. 39.100
+  libavcodec     61. 19.101 / 61. 19.101
+  libavformat    61.  7.103 / 61.  7.103
+  libavdevice    61.  3.100 / 61.  3.100
+  libavfilter    10.  5.100 / 10.  5.100
+  libswscale      8.  3.100 /  8.  3.100
+  libswresample   5.  3.100 /  5.  3.100
+  libpostproc    58.  3.100 / 58.  3.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/data/ep10v1loc_0/video.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf63.1.101
+  Duration: 00:13:55.50, start: 0.000000, bitrate: 528 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 328 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc63.1.101 libx264
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 191 kb/s (default)
+      Metadata:
+        handler_name    : SoundHandler
+        vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+Output #0, image2, to '/data/ep10v1loc_0/frames/f_%03d.jpg':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.7.103
+  Stream #0:0(und): Video: mjpeg, yuv420p(pc, progressive), 896x504, q=2-31, 200 kb/s, 0.02 fps, 0.02 tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc61.19.101 mjpeg
+      Side data:
+        cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A    
+frame=    1 fps=0.7 q=2.0 size=N/A time=00:00:52.21 bitrate=N/A speed=34.8x    
+frame=    1 fps=0.5 q=2.0 size=N/A time=00:00:52.21 bitrate=N/A speed=26.1x    
+frame=    2 fps=0.8 q=2.0 size=N/A time=00:01:44.43 bitrate=N/A speed=41.8x    
+frame=    3 fps=1.0 q=2.0 size=N/A time=00:02:36.65 bitrate=N/A speed=52.2x    
+frame=    4 fps=1.1 q=2.0 size=N/A time=00:03:28.87 bitrate=N/A speed=59.7x    
+frame=    4 fps=1.0 q=2.0 size=N/A time=00:03:28.87 bitrate=N/A speed=52.2x    
+frame=    5 fps=1.1 q=2.0 size=N/A time=00:04:21.09 bitrate=N/A speed=  58x    
+frame=    6 fps=1.2 q=2.0 size=N/A time=00:05:13.31 bitrate=N/A speed=62.6x    
+frame=    7 fps=1.3 q=2.0 size=N/A time=00:06:05.53 bitrate=N/A speed=66.4x    
+frame=    8 fps=1.3 q=2.0 size=N/A time=00:06:57.75 bitrate=N/A speed=69.6x    
+frame=    8 fps=1.2 q=2.0 size=N/A time=00:06:57.75 bitrate=N/A speed=64.3x    
+frame=    9 fps=1.3 q=2.0 size=N/A time=00:07:49.96 bitrate=N/A speed=67.1x    
+frame=   10 fps=1.3 q=2.0 size=N/A time=00:08:42.18 bitrate=N/A speed=69.6x    
+frame=   11 fps=1.4 q=2.0 size=N/A time=00:09:34.40 bitrate=N/A speed=71.8x    
+frame=   12 fps=1.4 q=2.0 size=N/A time=00:10:26.62 bitrate=N/A speed=73.7x    
+frame=   12 fps=1.3 q=2.0 size=N/A time=00:10:26.62 bitrate=N/A speed=69.6x    
+frame=   13 fps=1.4 q=2.0 size=N/A time=00:11:18.84 bitrate=N/A speed=71.4x    
+frame=   14 fps=1.4 q=2.0 size=N/A time=00:12:11.06 bitrate=N/A speed=73.1x    
+[out#0/image2 @ 0x63bc4d754100] video:1312KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=   16 fps=1.6 q=2.0 Lsize=N/A time=00:13:55.50 bitrate=N/A speed=81.2x    
+frames: 16 in /srv/workspace/youtube/ep10v1loc_0/frames (duration 835.5s)

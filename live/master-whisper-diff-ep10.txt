@@ -1,0 +1,6 @@
+transcript: master-whisper-ep10.json; segments=231; seconds=835.49625; span 0.00s .. 834.42s
+expected tokens: 123; missing: 0
+missing: (none)
+
+cosmetic ASR homophones observed (documented; audio verified separately):
+  DeepSeq (ASR homophone for DeepSeek; audio verified in samples/chunks)

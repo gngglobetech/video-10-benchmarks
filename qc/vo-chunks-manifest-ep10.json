@@ -1,0 +1,366 @@
+{
+  "voice": "am_michael",
+  "default_speed": 1.0,
+  "max_speed": 1.15,
+  "natural_gap_s": 0.25,
+  "chapters": [
+    {
+      "key": "coldopen",
+      "title": "1. Cold open — Hook [0:00–0:45; measured from Kokoro VO]",
+      "speed": 1.0,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "file": "repo\\03-audio\\final-ep10\\chunks\\chunk-coldopen-p01.wav",
+          "duration_s": 24.5062,
+          "words": 57,
+          "wpm": 139.6,
+          "speed": "existing",
+          "bytes": 1176374,
+          "tts_text": "Everybody told me eight Tesla V100s were too old to be fast. So I stopped guessing and measured. I ran Deep-Seak V four point one Flash, the twelve fourteen checkpoint, on my home lab: eight V100s, three thirty-two gigabyte cards and five sixteen gigabyte cards, one hundred seventy-six gigabytes of VRAM, five hundred three gigabytes of RAM."
+        },
+        {
+          "idx": 2,
+          "file": "repo\\03-audio\\final-ep10\\chunks\\chunk-coldopen-p02.wav",
+          "duration_s": 20.0595,
+          "words": 49,
+          "wpm": 146.6,
+          "speed": "existing",
+          "bytes": 962934,
+          "tts_text": "I measured prompt reading, decode speed, prompt reuse, concurrency, cold starts, and then I pulled five days of real traffic from the server logs. This is not an installation tutorial. This is the performance receipt. Let's see how fast this open model really is, and where it slows down."
+        }
+      ],
+      "words": 106,
+      "word_count_from_text": 106,
+      "vo_sum_s": 44.566,
+      "gap_total_s": 0.25,
+      "chapter_span_s": 44.816,
+      "chapter_wav_dur_s": 44.816,
+      "wpm_speech_only": 142.7
+    },
+    {
+      "key": "method",
+      "title": "2. Method, harness, and the version card [0:45–2:12; measured]",
+      "speed": 1.0,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "file": "repo\\03-audio\\final-ep10\\chunks\\chunk-method-p01.wav",
+          "duration_s": 45.8483,
+          "words": 109,
+          "wpm": 142.6,
+          "speed": "existing",
+          "bytes": 2200794,
+          "tts_text": "Quick method disclosure. The gold standard is Maya's official command-line bench on version one point two point thirty-five, with prompt reads at two thousand and eight thousand tokens and three timed answers. That bench loads its own engine, so it needs the server stopped. I did not stop or restart the box. Instead, every synthetic number here is a live API probe: greedy sampling, temperature zero, thinking off, fixed prompts, two hundred fifty-six token cap. It is not a controlled engine bench, and I label it that way on every card. Real-use numbers come from read-only captures of the live meter and logs, taken today at sixteen forty-four Eastern."
+        },
+        {
+          "idx": 2,
+          "file": "repo\\03-audio\\final-ep10\\chunks\\chunk-method-p02.wav",
+          "duration_s": 40.7287,
+          "words": 87,
+          "wpm": 128.2,
+          "speed": "existing",
+          "bytes": 1955054,
+          "tts_text": "Version story, once: the model is Deep-Seak V four point one Flash twelve fourteen. Official Deep-Seak API Deep-Seak flash serves that same twelve fourteen checkpoint. The engine timeline is one point two point nineteen, December fifteenth; one point two point twenty-one, December sixteenth, the day the model was installed; one point two point twenty-two, December seventeenth; and one point two point thirty-five, tagged December twentieth and running since December twenty-first. Two engine upgrades happened after install; the model pack stayed the same. That is the whole install story."
+        }
+      ],
+      "words": 196,
+      "word_count_from_text": 196,
+      "vo_sum_s": 86.577,
+      "gap_total_s": 0.25,
+      "chapter_span_s": 86.827,
+      "chapter_wav_dur_s": 86.827,
+      "wpm_speech_only": 135.8
+    },
+    {
+      "key": "prefill",
+      "title": "3. Prompt reading: 660 at 2K, 1,085 at 8K, 1,672–1,755 deep [2:12–3:25; measured]",
+      "speed": 1.0,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "file": "repo\\03-audio\\final-ep10\\chunks\\chunk-prefill-p01.wav",
+          "duration_s": 42.3172,
+          "words": 105,
+          "wpm": 148.9,
+          "speed": 1.0,
+          "bytes": 2031302,
+          "synth_wall_s": 8.92,
+          "tts_text": "Start with prompt reading, because that decides how long you wait before the first token appears. Three cold prompts at roughly two thousand tokens each, with unique openings so no prefix caysh could help, read at a median six hundred sixty point nine tokens per second. At roughly eight thousand tokens, three cold prompts read at one thousand eighty-five tokens per second. The ranges were tight: six hundred sixty point eight to six hundred sixty-one point two, and one thousand eighty-four point seven to one thousand eighty-six point nine. Prompt reading gets faster as the prompt gets longer, because fixed overhead spreads over more tokens."
+        },
+        {
+          "idx": 2,
+          "file": "repo\\03-audio\\final-ep10\\chunks\\chunk-prefill-p02.wav",
+          "duration_s": 30.2648,
+          "words": 71,
+          "wpm": 140.8,
+          "speed": 1.0,
+          "bytes": 1452790,
+          "synth_wall_s": 5.5,
+          "tts_text": "At depth, one cold sixty-five thousand token prompt read at one thousand seven hundred fifty-four tokens per second, finishing in about thirty-seven seconds. One cold two hundred sixty-two thousand token prompt ran at one thousand six hundred seventy-two tokens a second, taking about one hundred fifty-seven seconds. So a huge fresh context is fast per token, but the first wait is minutes. That is the cost the caysh exists to avoid."
+        }
+      ],
+      "words": 176,
+      "word_count_from_text": 176,
+      "vo_sum_s": 72.582,
+      "gap_total_s": 0.25,
+      "chapter_span_s": 72.832,
+      "chapter_wav_dur_s": 72.832,
+      "wpm_speech_only": 145.5
+    },
+    {
+      "key": "decode",
+      "title": "4. Decode speed: structured vs ordinary text [3:25–5:34; measured]",
+      "speed": 1.11,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "file": "repo\\03-audio\\final-ep10\\chunks\\chunk-decode-p01.wav",
+          "duration_s": 40.5473,
+          "words": 90,
+          "wpm": 133.2,
+          "speed": 1.11,
+          "bytes": 1946348,
+          "synth_wall_s": 7.53,
+          "tts_text": "Decode speed is where the honesty gets interesting. I ran six answers on the standard bench-style topics: a Python CSV parser, photosynthesis explained step by step, and an HTML canvas animation. The median decode speed was seventy-four point six tokens per second, with a range from fifty-seven point three to eighty-five. The code and HTML topics ran around seventy-four to eighty-five; the photosynthesis explanation ran around fifty-seven to fifty-eight. D-spark draft acceptance was eighty-five point seven five percent, one thousand fifty-nine drafts kept out of one thousand two hundred thirty-five."
+        },
+        {
+          "idx": 2,
+          "file": "repo\\03-audio\\final-ep10\\chunks\\chunk-decode-p02.wav",
+          "duration_s": 38.1646,
+          "words": 90,
+          "wpm": 141.5,
+          "speed": 1.11,
+          "bytes": 1831980,
+          "synth_wall_s": 7.49,
+          "tts_text": "Then ordinary text. Three plain narrative prompts ran at a median forty point one tokens per second, thirty-nine point one to forty-one point two. The six plain summaries from the earlier long-prompt probes ran at a median forty-seven point six, forty-four point eight to fifty-three point three. Pooled, ordinary text was forty-five point five tokens per second, range thirty-nine point one to fifty-three point three, with seventy-seven point three percent draft acceptance. Structured topics ran roughly one point six times faster than ordinary prose. Speculation predicts structured output much better."
+        },
+        {
+          "idx": 3,
+          "file": "repo\\03-audio\\final-ep10\\chunks\\chunk-decode-p03.wav",
+          "duration_s": 51.344,
+          "words": 114,
+          "wpm": 133.2,
+          "speed": 1.11,
+          "bytes": 2464592,
+          "synth_wall_s": 10.38,
+          "tts_text": "Now compare real traffic. The server log had five hundred fifty-seven parsed completed generations. Decode median was fifty point eight tokens per second, tenth percentile thirty-nine point zero, ninetieth percentile seventy-one point five. Median answer was six hundred tokens in seventeen seconds. Expert caysh hit was ninety-nine point five to one hundred percent, median one hundred. Engine summaries across eight hundred seventy-one logged requests show explicit D-spark acceptance at seventy-two point two four percent, and draft acceptance seventy-two point zero percent. One sample request: two thousand and forty-three drafts of two thousand three hundred four kept, but explicit D-spark five hundred thirteen of seven hundred thirty-seven, sixty-nine point six percent. Read the field carefully."
+        }
+      ],
+      "words": 294,
+      "word_count_from_text": 294,
+      "vo_sum_s": 130.056,
+      "gap_total_s": 0.5,
+      "chapter_span_s": 130.556,
+      "chapter_wav_dur_s": 130.556,
+      "wpm_speech_only": 135.6
+    },
+    {
+      "key": "cache",
+      "title": "5. Caching is the real superpower [5:34–7:19; measured]",
+      "speed": 1.04,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "file": "repo\\03-audio\\final-ep10\\chunks\\chunk-cache-p01.wav",
+          "duration_s": 36.4893,
+          "words": 85,
+          "wpm": 139.8,
+          "speed": "existing",
+          "bytes": 1751564,
+          "tts_text": "Caysh reuse is the real superpower. Fresh meter at sixteen forty-four Eastern: one thousand six hundred fifty-five requests pushed four hundred fifty point six million prompt tokens through the server. Four hundred twenty-three point three million of those were caysh hits; ninety-three point nine three percent hit the caysh. Only twenty-seven point four million tokens were fresh input. The server produced two point one million output tokens. Average request was about two hundred seventy-two thousand prompt tokens and one thousand two hundred eighty output tokens."
+        },
+        {
+          "idx": 2,
+          "file": "repo\\03-audio\\final-ep10\\chunks\\chunk-cache-p02.wav",
+          "duration_s": 34.1503,
+          "words": 80,
+          "wpm": 140.6,
+          "speed": "existing",
+          "bytes": 1639292,
+          "tts_text": "Here is a real request from the engine log. Request thirty-two had six hundred seventy-six thousand sixty-three prompt tokens; six hundred seventy-five thousand seven hundred fifteen were reused, only three hundred forty-eight were read fresh, in three point six seconds at ninety-seven tokens per second. Then it generated two thousand five hundred seventy-seven tokens in thirty-eight point nine seconds at sixty-six point two tokens per second. That means ninety-nine point nine five percent of that prompt was a caysh hit."
+        },
+        {
+          "idx": 3,
+          "file": "repo\\03-audio\\final-ep10\\chunks\\chunk-cache-p03.wav",
+          "duration_s": 33.1762,
+          "words": 72,
+          "wpm": 130.2,
+          "speed": "existing",
+          "bytes": 1592536,
+          "tts_text": "My depth probes show the same lever. A sixty-five thousand token repeat reused sixty-five thousand five hundred thirty-four tokens from caysh and spent thirty-seven point eight milliseconds reading one new token. A two hundred sixty-two thousand token repeat reused two hundred sixty-two thousand one hundred forty-two tokens from caysh and spent thirty-seven point nine milliseconds. Compare that to one hundred fifty-seven seconds cold. First touch costs minutes; every reused turn costs milliseconds."
+        }
+      ],
+      "words": 237,
+      "word_count_from_text": 237,
+      "vo_sum_s": 103.816,
+      "gap_total_s": 0.5,
+      "chapter_span_s": 104.316,
+      "chapter_wav_dur_s": 104.316,
+      "wpm_speech_only": 137.0
+    },
+    {
+      "key": "workload",
+      "title": "6. Five days of real work [7:19–9:18; measured]",
+      "speed": 1.11,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "file": "repo\\03-audio\\final-ep10\\chunks\\chunk-workload-p01.wav",
+          "duration_s": 49.1397,
+          "words": 100,
+          "wpm": 122.1,
+          "speed": 1.11,
+          "bytes": 2358786,
+          "synth_wall_s": 9.04,
+          "tts_text": "The meter window was five point seven four days, one hundred thirty-seven point nine hours, since install night on December sixteenth. Daily rows tell the story better than totals. December seventeenth: one hundred forty-three requests, caysh hit rate ninety-six point eight percent. December nineteenth: two hundred eleven requests, caysh hit rate only forty point four percent, a fresh-reading day. December twentieth: four hundred thirty-eight requests, caysh hit rate ninety-five point five percent. December twenty-first: seven hundred eighty-nine requests, caysh hit rate ninety-nine point two percent. December twenty-second by sixteen forty-four: seventy-three requests, caysh hit rate ninety-two point two percent. December eighteenth had no model traffic."
+        },
+        {
+          "idx": 2,
+          "file": "repo\\03-audio\\final-ep10\\chunks\\chunk-workload-p02.wav",
+          "duration_s": 41.7638,
+          "words": 99,
+          "wpm": 142.2,
+          "speed": 1.11,
+          "bytes": 2004742,
+          "synth_wall_s": 8.42,
+          "tts_text": "Across the engine request summaries, eight hundred seventy-one logged requests pushed two hundred forty-three point five million prompt tokens, ninety-eight point nine three percent reused, and generated one point zero six million tokens. Segment decode medians were forty-nine point six, fifty-two point three, and forty-four point four tokens per second. Context depth was real, not a demo: six hundred fifty-seven logged requests had at least one hundred thousand prompt tokens, one hundred sixty-six had at least five hundred twelve thousand, and the largest prompt reached six hundred seventy-six thousand and sixty-three tokens. This box is serving long agent sessions."
+        },
+        {
+          "idx": 3,
+          "file": "repo\\03-audio\\final-ep10\\chunks\\chunk-workload-p03.wav",
+          "duration_s": 28.148,
+          "words": 73,
+          "wpm": 155.6,
+          "speed": 1.11,
+          "bytes": 1351180,
+          "synth_wall_s": 5.46,
+          "tts_text": "Limits showed up as well. The log has one canceled disconnect: zero tokens in two hundred sixty-nine seconds. The longest engine wait was two hundred seventy-two seconds for a request queued behind a long prompt read, with warnings up to two hundred fifty-three seconds. Cold start took two hundred twenty seconds: the server restarted today at fifteen forty-six and became ready at fifteen fifty twenty-nine. None of that was me touching the engine."
+        }
+      ],
+      "words": 272,
+      "word_count_from_text": 272,
+      "vo_sum_s": 119.052,
+      "gap_total_s": 0.5,
+      "chapter_span_s": 119.552,
+      "chapter_wav_dur_s": 119.552,
+      "wpm_speech_only": 137.1
+    },
+    {
+      "key": "limits",
+      "title": "7. Concurrency, cold starts, and limits [9:18–10:50; measured]",
+      "speed": 1.07,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "file": "repo\\03-audio\\final-ep10\\chunks\\chunk-limits-p01.wav",
+          "duration_s": 46.9766,
+          "words": 106,
+          "wpm": 135.4,
+          "speed": "existing",
+          "bytes": 2254956,
+          "tts_text": "Concurrency changed today. The config was updated at three forty-six PM Eastern to parallel three, and the server now reports three total slots, not two. The server log says three conversations at once. Three slots still share eight GPUs. In a live burst, three simultaneous two hundred fifty-six token calls decoded at twenty-five point six, twenty-five point four, and forty-one point four tokens per second, median twenty-five point six. Together they finished in about ten point three seconds, aggregate seventy-one point four tokens per second, almost the same as one solo structured request at seventy-four point six. Slots add concurrency capacity, not three times the throughput."
+        },
+        {
+          "idx": 2,
+          "file": "repo\\03-audio\\final-ep10\\chunks\\chunk-limits-p02.wav",
+          "duration_s": 44.9164,
+          "words": 103,
+          "wpm": 137.6,
+          "speed": "existing",
+          "bytes": 2156066,
+          "tts_text": "A fourth simultaneous request waited six point five seconds for a slot, then decoded at thirty-five point six tokens per second. So three slots queue at four requests. Memory is tight by design: at capture, the eight cards held one hundred sixty-eight gigabytes of their one hundred seventy-six gigabyte capacity; RAM had four hundred sixty-one gigabytes available; swap stayed unused. The engine fills VRAM with experts to a small reserve. The model context is one million forty-eight thousand five hundred seventy-six tokens, and it actually served six hundred seventy-six thousand and sixty-three tokens. The API side publishes two thousand five hundred concurrent requests."
+        }
+      ],
+      "words": 209,
+      "word_count_from_text": 209,
+      "vo_sum_s": 91.893,
+      "gap_total_s": 0.25,
+      "chapter_span_s": 92.143,
+      "chapter_wav_dur_s": 92.143,
+      "wpm_speech_only": 136.5
+    },
+    {
+      "key": "caveats",
+      "title": "8. Honest caveats [10:50–11:48; measured]",
+      "speed": 1.0,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "file": "repo\\03-audio\\final-ep10\\chunks\\chunk-caveats-p01.wav",
+          "duration_s": 39.487,
+          "words": 92,
+          "wpm": 139.8,
+          "speed": "existing",
+          "bytes": 1895456,
+          "tts_text": "Honest caveats. First, the synthetic numbers are live API probes, not official engine bench; the official bench was not run because it needs a server stop, and no official bench result should be treated as verified until the owner runs that window. Second, probes use greedy temperature zero with thinking off and a two hundred fifty-six token cap; real traffic defaults to temperature one and high reasoning, so the fifty point eight real median includes thinking and sampling. Third, my long prompts were synthetic repeated paragraphs; prompt content can change prompt-reading rates."
+        },
+        {
+          "idx": 2,
+          "file": "repo\\03-audio\\final-ep10\\chunks\\chunk-caveats-p02.wav",
+          "duration_s": 17.6625,
+          "words": 41,
+          "wpm": 139.3,
+          "speed": "existing",
+          "bytes": 847876,
+          "tts_text": "Fourth, the rig is shared, power numbers come from earlier GPU-only wall measurements, the caysh meter moves daily, and paid API throughput was not measured. So do not claim local is faster than Deep-Seak's hosted endpoint; I only measured this box."
+        }
+      ],
+      "words": 133,
+      "word_count_from_text": 133,
+      "vo_sum_s": 57.15,
+      "gap_total_s": 0.25,
+      "chapter_span_s": 57.4,
+      "chapter_wav_dur_s": 57.4,
+      "wpm_speech_only": 139.6
+    },
+    {
+      "key": "gap",
+      "title": "9. The Gap [11:48–13:52; measured — ENDS WITH \"the Gap\"]",
+      "speed": 1.09,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "file": "repo\\03-audio\\final-ep10\\chunks\\chunk-gap-p01.wav",
+          "duration_s": 44.1488,
+          "words": 93,
+          "wpm": 126.4,
+          "speed": "existing",
+          "bytes": 2119222,
+          "tts_text": "Now the Gap. Official Deep-Seak pricing, fetched today, December twenty-second, says Deep-Seak flash is served by the same Deep-Seak V four point one Flash twelve fourteen checkpoint. One million context, three hundred eighty-four thousand max output, and two thousand five hundred concurrent requests. Off-peak rates per million tokens: caysh hit input three-tenths of a cent, caysh miss input fifteen cents, output sixty cents. Peak is exactly double. So the same fresh tokens: caysh hit input one dollar twenty-seven, caysh miss input four dollars eleven, output one dollar twenty-seven; total six dollars sixty-five off-peak, or thirteen dollars twenty-nine peak."
+        },
+        {
+          "idx": 2,
+          "file": "repo\\03-audio\\final-ep10\\chunks\\chunk-gap-p02.wav",
+          "duration_s": 35.6358,
+          "words": 80,
+          "wpm": 134.7,
+          "speed": "existing",
+          "bytes": 1710594,
+          "tts_text": "Electricity for the same one hundred thirty-seven point nine hours, using earlier measured GPU wall power for all eight cards and stated fifteen cents per kilowatt-hour: at about three hundred watts idle, six dollars twenty; at six hundred sixty-seven watts bench load, thirteen dollars seventy-nine. My live idle snapshot today was three hundred forty-six watts GPU-only, which gives seven dollars sixteen. These are calculations, not invoices, and they are GPUs only, no CPU, RAM, or fans. The rig is shared."
+        },
+        {
+          "idx": 3,
+          "file": "repo\\03-audio\\final-ep10\\chunks\\chunk-gap-p03.wav",
+          "duration_s": 42.5712,
+          "words": 106,
+          "wpm": 149.4,
+          "speed": "existing",
+          "bytes": 2043494,
+          "tts_text": "Verdict: model gap zero, because it is literally the same checkpoint. Local performance is solid: fifty point eight tokens per second median in real traffic, seventy-four point six on structured decode, one thousand eighty-five prompt reading at eight K, deep context up to six hundred seventy-six thousand and sixty-three tokens. But local is not cheaper: power sits in the same range as the API calculation. What you buy locally is privacy, control, and no meter; what you give up is three slots against two thousand five hundred concurrent API requests. Faster than the paid API? Not measured. Cheaper? No. Same model? Yes. That is the Gap."
+        }
+      ],
+      "words": 279,
+      "word_count_from_text": 279,
+      "vo_sum_s": 122.356,
+      "gap_total_s": 0.5,
+      "chapter_span_s": 122.856,
+      "chapter_wav_dur_s": 122.856,
+      "wpm_speech_only": 136.8
+    }
+  ],
+  "total_wall_s": 101.3,
+  "total_speech_s": 828.048,
+  "total_words": 1902,
+  "overall_wpm_speech_only": 137.8
+}

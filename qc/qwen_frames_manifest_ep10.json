@@ -1,0 +1,124 @@
+{
+  "model": "qwen3-vl-8b-instruct",
+  "max_tokens": 800,
+  "items": [
+    {
+      "name": "frame-sheet-1",
+      "image": "/home/owner/ep10-qc/render-sheets/sheet-1.png",
+      "prompt": "You are an independent vision reviewer for 4-frame sheets extracted from the FINAL 1920x1080@30 render of VIDEO 10 draft v1 (How Fast Is DeepSeek-V4.1-Flash on Tesla V100? I Measured Everything, ~13:53). Each 1920x1080 sheet has FOUR 960x540 frames from the 1920x1080 render (top-left, top-right, bottom-left, bottom-right). Tile map for this sheet: top-left frame 1 @ 00:26 -> expected card 'coldopen-rig': Rig diagram + WHAT I ACTUALLY MEASURED list: 8x V100 176GB, 503GB RAM, DeepSeek-V4.1-Flash-1214, Maya v1.2.35, PP 660.9/1,085.0, decode 74.6/45.5, cache 93.93%, 3 slots, 220s/272s, 1,655 req.; top-right frame 2 @ 01:18 -> expected card 'method-harness': HARNESS DISCLOSURE: OFFICIAL ENGINE BENCH NOT RUN/UNVERIFIED; LIVE API PROBES greedy temp0 thinking off 256 tokens; REAL-USE LOGS capture 16:44:49 EST.; bottom-left frame 3 @ 02:10 -> expected card 'version-timeline': ONE CLEAN VERSION STORY: model DeepSeek-V4.1-Flash-1214 (API deepseek-flash same); timeline v1.2.19 f8cbd3e0 Dec15 -> v1.2.21 e625ac9a Dec16 MODEL INSTALLED -> v1.2.22 223fb900 Dec17 -> v1.2.35 48e7fc22 tag Dec20 running since Dec21 CURRENT.; bottom-right frame 4 @ 03:02 -> expected card 'pp-cold-cost': DEPTH: 64K 65,535 tokens cold 1,754.8 tok/s 37.35s / repeat 37.8 ms cache_n 65,534; 256K 262,143 tokens cold 1,672.3 tok/s 156.8s / repeat 37.9 ms cache_n 262,142.. Return VERDICT: PASS or VERDICT: FAIL on the first line, then one line for this sheet PASS/FAIL with defects by tile. Check ONLY what is visible: every tile shows its expected fresh 1920x1080 card (not blank/wrong/old VIDEO 9 black rack, not AI terminal screens); text legible at half-size with no tofu/clipping/collisions; key numbers/spellings read correctly where legible; no artifacts/stretching/old reused cards. Be concise, <=80 words. Do not invent defects."
+    },
+    {
+      "name": "frame-sheet-2",
+      "image": "/home/owner/ep10-qc/render-sheets/sheet-2.png",
+      "prompt": "You are an independent vision reviewer for 4-frame sheets extracted from the FINAL 1920x1080@30 render of VIDEO 10 draft v1 (How Fast Is DeepSeek-V4.1-Flash on Tesla V100? I Measured Everything, ~13:53). Each 1920x1080 sheet has FOUR 960x540 frames from the 1920x1080 render (top-left, top-right, bottom-left, bottom-right). Tile map for this sheet: top-left frame 5 @ 03:54 -> expected card 'decode-struct': DECODE STRUCTURED: 74.6 tok/s median (57.3-85.0), topics CSV 74.6/photo 57.6/HTML 84.0, draft acceptance 85.75% (1,059/1,235).; top-right frame 6 @ 04:47 -> expected card 'decode-log': REAL TRAFFIC DECODE: verbatim server-log lines 16:44:33/38/45, 557 parsed, median 50.8 tok/s p10 39.0 p90 71.5, cache 99.5-100%; DSpark 72.24%, sample #32 DSpark 513/737 69.61% vs all drafts 88.67%.; bottom-left frame 7 @ 05:39 -> expected card 'meter-cache': TOKEN-SAVINGS METER: prompt 450,635,407; cached 423,263,396=93.93%; uncached 27,372,011=6.07%; output 2,117,694; 1,655 req; avg 272,287 prompt/1,280 output; 5.74d/137.9h.; bottom-right frame 8 @ 06:31 -> expected card 'log-request32': ONE REAL REQUEST #32 verbatim engine log: prompt 676063 = 675715 reused + 348 read 3585 ms (97.1 tok/s), 2577 generated 38926 ms (66.20 tok/s), drafts 2043/2304, DSpark 513/737; 99.95% cached.. Return VERDICT: PASS or VERDICT: FAIL on the first line, then one line for this sheet PASS/FAIL with defects by tile. Check ONLY what is visible: every tile shows its expected fresh 1920x1080 card (not blank/wrong/old VIDEO 9 black rack, not AI terminal screens); text legible at half-size with no tofu/clipping/collisions; key numbers/spellings read correctly where legible; no artifacts/stretching/old reused cards. Be concise, <=80 words. Do not invent defects."
+    },
+    {
+      "name": "frame-sheet-3",
+      "image": "/home/owner/ep10-qc/render-sheets/sheet-3.png",
+      "prompt": "You are an independent vision reviewer for 4-frame sheets extracted from the FINAL 1920x1080@30 render of VIDEO 10 draft v1 (How Fast Is DeepSeek-V4.1-Flash on Tesla V100? I Measured Everything, ~13:53). Each 1920x1080 sheet has FOUR 960x540 frames from the 1920x1080 render (top-left, top-right, bottom-left, bottom-right). Tile map for this sheet: top-left frame 9 @ 07:23 -> expected card 'daily-table': DAILY TRAFFIC TABLE: Dec16 1/0.0%; Dec17 143/96.8%; Dec18 0; Dec19 211/40.4%; Dec20 438/95.5%; Dec21 789/99.2%; Dec22* 73/92.2% partial; TOTAL 1,655 req/450,635,407 prompt/93.93%/2,117,694 output.; top-right frame 10 @ 08:16 -> expected card 'engine-summary': ENGINE SUMMARIES + CONTEXT DEPTH: 871 logged requests, 98.93% reused (240,892,417/243,503,724), 1,059,283 generated, TG medians 49.6/52.27/44.42, DSpark 72.24%; 657 >=100K, 166 >=512K, max 676,063 tokens.; bottom-left frame 11 @ 09:08 -> expected card 'limits-log': REAL LIMITS verbatim lines: cancel 0 tokens/269s, wait 272s, warning 253s, still starting 220s, ready 15:50:29; tiles max wait 272s, warning 253s, cold start 220s, canceled 0 tok/269s.; bottom-right frame 12 @ 10:00 -> expected card 'slots-concurrency': CONCURRENCY 3 LIVE SLOTS: --parallel 3, total_slots 3, 3 conversations at once; 3 slots x 8 GPUs; burst solo 74.6, req1 25.6/req2 25.4/req3 41.4, aggregate 71.4 tok/s; 4th waited ~6.5s then 35.6 tok/s; API 2,500.. Return VERDICT: PASS or VERDICT: FAIL on the first line, then one line for this sheet PASS/FAIL with defects by tile. Check ONLY what is visible: every tile shows its expected fresh 1920x1080 card (not blank/wrong/old VIDEO 9 black rack, not AI terminal screens); text legible at half-size with no tofu/clipping/collisions; key numbers/spellings read correctly where legible; no artifacts/stretching/old reused cards. Be concise, <=80 words. Do not invent defects."
+    },
+    {
+      "name": "frame-sheet-4",
+      "image": "/home/owner/ep10-qc/render-sheets/sheet-4.png",
+      "prompt": "You are an independent vision reviewer for 4-frame sheets extracted from the FINAL 1920x1080@30 render of VIDEO 10 draft v1 (How Fast Is DeepSeek-V4.1-Flash on Tesla V100? I Measured Everything, ~13:53). Each 1920x1080 sheet has FOUR 960x540 frames from the 1920x1080 render (top-left, top-right, bottom-left, bottom-right). Tile map for this sheet: top-left frame 13 @ 10:52 -> expected card 'limits-board': SYSTEM LIMITS: VRAM 172,478/180,224 MiB=95.7%=168.4/176.0 GiB; RAM 461 GiB available; swap 0; ctx 1,048,576 KV fp4; served 676,063; FP4 KV ~8.8 GiB reference; 2,500 API concurrency.; top-right frame 14 @ 11:44 -> expected card 'caveats-limits': CAVEATS 2: power basis ep4 667W bench/~300-323W idle, $0.15/kWh stated GPUs only; meter moves capture 16:44:49 EST partial; paid API throughput UNVERIFIED; depth prompts synthetic repeated paragraphs; only measured this box.; bottom-left frame 15 @ 12:37 -> expected card 'gap-receipt': THE GAP RECEIPT: API off-peak $6.65, peak $13.29; power idle ~300W $6.20, bench 667W $13.79, live idle 346.09W $7.16; 137.9 h; calculations not invoices; GPUs only; power brackets API bill -> NOT cheaper.; bottom-right frame 16 @ 13:29 -> expected card 'gap-endcard': THE GAP VERDICT: Model gap 0 (same checkpoint); local performance 50.8 real/74.6 structured/1,085 PP@8K/served 676,063; buys privacy/control/no meter; gives up 3 slots vs 2,500 API concurrency; paid API throughput UNVERIFIED; Cheaper NO; Same model YES; 'That is the Gap.'. Return VERDICT: PASS or VERDICT: FAIL on the first line, then one line for this sheet PASS/FAIL with defects by tile. Check ONLY what is visible: every tile shows its expected fresh 1920x1080 card (not blank/wrong/old VIDEO 9 black rack, not AI terminal screens); text legible at half-size with no tofu/clipping/collisions; key numbers/spellings read correctly where legible; no artifacts/stretching/old reused cards. Be concise, <=80 words. Do not invent defects."
+    }
+  ],
+  "frames": [
+    {
+      "index": 1,
+      "t": 26,
+      "card": "coldopen-rig",
+      "desc": "Rig diagram + WHAT I ACTUALLY MEASURED list: 8x V100 176GB, 503GB RAM, DeepSeek-V4.1-Flash-1214, Maya v1.2.35, PP 660.9/1,085.0, decode 74.6/45.5, cache 93.93%, 3 slots, 220s/272s, 1,655 req."
+    },
+    {
+      "index": 2,
+      "t": 78,
+      "card": "method-harness",
+      "desc": "HARNESS DISCLOSURE: OFFICIAL ENGINE BENCH NOT RUN/UNVERIFIED; LIVE API PROBES greedy temp0 thinking off 256 tokens; REAL-USE LOGS capture 16:44:49 EST."
+    },
+    {
+      "index": 3,
+      "t": 130,
+      "card": "version-timeline",
+      "desc": "ONE CLEAN VERSION STORY: model DeepSeek-V4.1-Flash-1214 (API deepseek-flash same); timeline v1.2.19 f8cbd3e0 Dec15 -> v1.2.21 e625ac9a Dec16 MODEL INSTALLED -> v1.2.22 223fb900 Dec17 -> v1.2.35 48e7fc22 tag Dec20 running since Dec21 CURRENT."
+    },
+    {
+      "index": 4,
+      "t": 182,
+      "card": "pp-cold-cost",
+      "desc": "DEPTH: 64K 65,535 tokens cold 1,754.8 tok/s 37.35s / repeat 37.8 ms cache_n 65,534; 256K 262,143 tokens cold 1,672.3 tok/s 156.8s / repeat 37.9 ms cache_n 262,142."
+    },
+    {
+      "index": 5,
+      "t": 234,
+      "card": "decode-struct",
+      "desc": "DECODE STRUCTURED: 74.6 tok/s median (57.3-85.0), topics CSV 74.6/photo 57.6/HTML 84.0, draft acceptance 85.75% (1,059/1,235)."
+    },
+    {
+      "index": 6,
+      "t": 287,
+      "card": "decode-log",
+      "desc": "REAL TRAFFIC DECODE: verbatim server-log lines 16:44:33/38/45, 557 parsed, median 50.8 tok/s p10 39.0 p90 71.5, cache 99.5-100%; DSpark 72.24%, sample #32 DSpark 513/737 69.61% vs all drafts 88.67%."
+    },
+    {
+      "index": 7,
+      "t": 339,
+      "card": "meter-cache",
+      "desc": "TOKEN-SAVINGS METER: prompt 450,635,407; cached 423,263,396=93.93%; uncached 27,372,011=6.07%; output 2,117,694; 1,655 req; avg 272,287 prompt/1,280 output; 5.74d/137.9h."
+    },
+    {
+      "index": 8,
+      "t": 391,
+      "card": "log-request32",
+      "desc": "ONE REAL REQUEST #32 verbatim engine log: prompt 676063 = 675715 reused + 348 read 3585 ms (97.1 tok/s), 2577 generated 38926 ms (66.20 tok/s), drafts 2043/2304, DSpark 513/737; 99.95% cached."
+    },
+    {
+      "index": 9,
+      "t": 443,
+      "card": "daily-table",
+      "desc": "DAILY TRAFFIC TABLE: Dec16 1/0.0%; Dec17 143/96.8%; Dec18 0; Dec19 211/40.4%; Dec20 438/95.5%; Dec21 789/99.2%; Dec22* 73/92.2% partial; TOTAL 1,655 req/450,635,407 prompt/93.93%/2,117,694 output."
+    },
+    {
+      "index": 10,
+      "t": 496,
+      "card": "engine-summary",
+      "desc": "ENGINE SUMMARIES + CONTEXT DEPTH: 871 logged requests, 98.93% reused (240,892,417/243,503,724), 1,059,283 generated, TG medians 49.6/52.27/44.42, DSpark 72.24%; 657 >=100K, 166 >=512K, max 676,063 tokens."
+    },
+    {
+      "index": 11,
+      "t": 548,
+      "card": "limits-log",
+      "desc": "REAL LIMITS verbatim lines: cancel 0 tokens/269s, wait 272s, warning 253s, still starting 220s, ready 15:50:29; tiles max wait 272s, warning 253s, cold start 220s, canceled 0 tok/269s."
+    },
+    {
+      "index": 12,
+      "t": 600,
+      "card": "slots-concurrency",
+      "desc": "CONCURRENCY 3 LIVE SLOTS: --parallel 3, total_slots 3, 3 conversations at once; 3 slots x 8 GPUs; burst solo 74.6, req1 25.6/req2 25.4/req3 41.4, aggregate 71.4 tok/s; 4th waited ~6.5s then 35.6 tok/s; API 2,500."
+    },
+    {
+      "index": 13,
+      "t": 652,
+      "card": "limits-board",
+      "desc": "SYSTEM LIMITS: VRAM 172,478/180,224 MiB=95.7%=168.4/176.0 GiB; RAM 461 GiB available; swap 0; ctx 1,048,576 KV fp4; served 676,063; FP4 KV ~8.8 GiB reference; 2,500 API concurrency."
+    },
+    {
+      "index": 14,
+      "t": 704,
+      "card": "caveats-limits",
+      "desc": "CAVEATS 2: power basis ep4 667W bench/~300-323W idle, $0.15/kWh stated GPUs only; meter moves capture 16:44:49 EST partial; paid API throughput UNVERIFIED; depth prompts synthetic repeated paragraphs; only measured this box."
+    },
+    {
+      "index": 15,
+      "t": 757,
+      "card": "gap-receipt",
+      "desc": "THE GAP RECEIPT: API off-peak $6.65, peak $13.29; power idle ~300W $6.20, bench 667W $13.79, live idle 346.09W $7.16; 137.9 h; calculations not invoices; GPUs only; power brackets API bill -> NOT cheaper."
+    },
+    {
+      "index": 16,
+      "t": 809,
+      "card": "gap-endcard",
+      "desc": "THE GAP VERDICT: Model gap 0 (same checkpoint); local performance 50.8 real/74.6 structured/1,085 PP@8K/served 676,063; buys privacy/control/no meter; gives up 3 slots vs 2,500 API concurrency; paid API throughput UNVERIFIED; Cheaper NO; Same model YES; 'That is the Gap.'"
+    }
+  ]
+}

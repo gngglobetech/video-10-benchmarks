@@ -1,0 +1,179 @@
+== pwd: /e/youtube ==
+== ruff ==
+All checks passed!
+RUFF_EXIT=0
+== bash -n owner runbook script (NOT executed) ==
+BASH_N_EXIT=0
+== artifact tests ==
+PASS exists:06-benchmarks/video-10-deepseek-v41-perf/BENCH-PLAN.md
+PASS exists:06-benchmarks/video-10-deepseek-v41-perf/RESULTS.md
+PASS exists:06-benchmarks/video-10-deepseek-v41-perf/RESEARCH.md
+PASS exists:06-benchmarks/video-10-deepseek-v41-perf/TITLE-OPTIONS.md
+PASS exists:06-benchmarks/video-10-deepseek-v41-perf/OWNER-RUNBOOK.md
+PASS exists:06-benchmarks/video-10-deepseek-v41-perf/chapter-timestamps.md
+PASS exists:06-benchmarks/video-10-deepseek-v41-perf/README.md
+PASS exists:06-benchmarks/video-10-deepseek-v41-perf/QC-ep10-v1.md
+PASS exists:01-scripts/2026-12-22-deepseek-v41-flash-on-tesla-v100-performance.md
+PASS exists:05-exports/video-10-draft-v1.mp4
+PASS exists:05-exports/video-10-draft-v1.srt
+PASS exists:04-thumbnails/ep10/FINAL-thumbnail-ep10.png
+PASS exists:04-thumbnails/ep10/ep10-concept-A-1280x720.png
+PASS exists:04-thumbnails/ep10/ep10-concept-B-1280x720.png
+PASS exists:04-thumbnails/ep10/ep10-concept-C-1280x720.png
+PASS capture:stamp
+PASS capture:req1655
+PASS capture:prompt450635407
+PASS capture:cached93.93
+PASS capture:output2117694
+PASS capture:slots3_live
+PASS capture:parallel3
+PASS capture:serverlog557
+PASS capture:maxprompt676063
+PASS capture:cold220_wait272
+PASS capture:summaries871
+PASS probes:label_not_bench
+PASS probes:PP2K660.9
+PASS probes:PP8K1085.0
+PASS probes:struct74.6
+PASS probes:struct_draft85.75
+PASS probes:ordinary45.5
+PASS probes:ordinary_draft77.3
+PASS probes:depth64k
+PASS probes:depth256k
+PASS probes:burst3_tg
+PASS probes:burst4_wait
+PASS gap:offpeak6.65
+PASS gap:peak13.29
+PASS gap:power6.20_13.79
+PASS gap:live_idle346.09_7.16
+PASS gap:model0_notcheaper
+PASS gap:concurrency
+PASS source:references/deepseek-pricing-2026-12-22.md
+PASS source:references/deepseek-rate-limit-2026-12-22.md
+PASS source:references/secondary-pricing-corollary-2026-12-22.md
+PASS source:official_1214
+PASS script:words_1800_2100 [1902]
+PASS script:ends_gap
+PASS script:install_beat_le45s_words [87 words]
+PASS script:title_keywords
+PASS script:no_unfilled_placeholders
+PASS vo:voice
+PASS vo:speed_natural
+PASS vo:all_speeds_1.0_1.15
+PASS vo:no_chapter_over155 [[142.7, 135.8, 145.5, 135.6, 137.0, 137.1, 136.5, 139.6, 136.8]]
+PASS vo:22_chunks_exists_nonzero [22]
+PASS timeline:no_fixed_800 [835.4962]
+PASS timeline:duration_12_15_min [835.4962]
+PASS timeline:9_chapters
+PASS timeline:22_card_segments
+PASS timeline:max_silence_le3s [1.0]
+PASS timeline:all_chapter_wpm_135_155 [[142.7, 135.8, 145.5, 135.6, 137.0, 137.1, 136.5, 139.6, 136.8]]
+PASS timeline:all_chapter_speed_le1.15
+PASS timeline:chapter_transitions_contiguous
+PASS timeline:hook_start0
+PASS timeline:last_chapter_gap
+PASS cards:22
+PASS cards:overflow0
+PASS cards:overlap0
+PASS cards:boxes_total [586]
+PASS card_png:title-coldopen [(1920, 1080)]
+PASS card_png:coldopen-rig [(1920, 1080)]
+PASS card_png:method-harness [(1920, 1080)]
+PASS card_png:version-timeline [(1920, 1080)]
+PASS card_png:pp-bars [(1920, 1080)]
+PASS card_png:pp-cold-cost [(1920, 1080)]
+PASS card_png:decode-struct [(1920, 1080)]
+PASS card_png:decode-ordinary [(1920, 1080)]
+PASS card_png:decode-log [(1920, 1080)]
+PASS card_png:meter-cache [(1920, 1080)]
+PASS card_png:log-request32 [(1920, 1080)]
+PASS card_png:cache-ms [(1920, 1080)]
+PASS card_png:daily-table [(1920, 1080)]
+PASS card_png:engine-summary [(1920, 1080)]
+PASS card_png:limits-log [(1920, 1080)]
+PASS card_png:slots-concurrency [(1920, 1080)]
+PASS card_png:limits-board [(1920, 1080)]
+PASS card_png:caveats-method [(1920, 1080)]
+PASS card_png:caveats-limits [(1920, 1080)]
+PASS card_png:gap-pricing [(1920, 1080)]
+PASS card_png:gap-receipt [(1920, 1080)]
+PASS card_png:gap-endcard [(1920, 1080)]
+PASS cards:qwen22_files [22]
+PASS cards:qwen_all_pass
+PASS thumb:A_1280x720
+PASS thumb:A_640x360
+PASS thumb_raw:A_1024
+PASS thumb_qwen_raw:A_pass
+PASS thumb_qwen_final:A_pass
+PASS thumb:B_1280x720
+PASS thumb:B_640x360
+PASS thumb_raw:B_1024
+PASS thumb_qwen_raw:B_pass
+PASS thumb_qwen_final:B_pass
+PASS thumb:C_1280x720
+PASS thumb:C_640x360
+PASS thumb_raw:C_1024
+PASS thumb_qwen_raw:C_pass
+PASS thumb_qwen_final:C_pass
+PASS thumb:final_staged_C
+PASS thumb:final_1280x720
+PASS render:1920x1080
+PASS render:30fps
+PASS render:h264
+PASS render:aac48k_stereo
+PASS render:frames_match
+PASS render:not_old_1280x720
+PASS srt:coverage100
+PASS srt:end_matches_duration
+PASS srt:cues_count [234]
+PASS package:all_checks_true [{'video_1920x1080': True, 'fps_30': True, 'h264': True, 'aac': True, 'audio_48000': True, 'audio_stereo': True, 'video_frames_match': True, 'no_silent_gap_over_3s': True, 'srt_coverage_100': True, 'cards_22': True, 'per_chapter_levels_present': True, 'no_clipping': True, 'chapter_means_uniform_within_3db': True}]
+PASS whisper:missing0
+PASS qc_file:render-transcript-ep10.json
+PASS qc_file:render-transcript-ep10.txt
+PASS qc_file:render-captions-ep10.md
+PASS qc_file:render-dossier-ep10.md
+PASS qc_file:yt-transcribe-ep10v1local0.log
+PASS qc_file:yt-frames-ep10v1local0.log
+PASS qc_file:yt-captions-ep10v1local0.log
+PASS qc_file:yt-dossier-ep10v1local0.log
+PASS frames:qwen4_sheets [4]
+PASS frames:qwen_all_pass
+PASS qc_doc:mentions_hard_gate_pass
+PASS honesty:official_bench_unverified
+PASS honesty:slots3_current
+PASS fresh:no_old_meter1358_in_script
+SUMMARY: 137/137 checks passed; fails=0
+VERIFY_ARTIFACTS_EXIT=0
+== ffprobe final render ==
+{
+    "programs": [
+
+    ],
+    "stream_groups": [
+
+    ],
+    "streams": [
+        {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "nb_frames": "25065"
+        },
+        {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "nb_frames": "39165"
+        }
+    ],
+    "format": {
+        "duration": "835.500000",
+        "size": "55222593"
+    }
+}
+FFPROBE_EXIT=0
+VERIFY_OK

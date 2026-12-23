@@ -1,0 +1,1024 @@
+{
+  "stamp": "2026-12-22",
+  "basis": "measured Kokoro chunk durations (ffprobe) + natural gaps; Whisper measured starts recorded in live/timeline-ep10.json after master/final transcription",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "natural_gap_s": 0.25,
+  "chapter_gap_s": 0.4,
+  "end_hold_s": 1.0,
+  "total_s": 835.4962,
+  "total_hms": "13:55",
+  "total_words": 1902,
+  "overall_wpm_speech_only": 137.8,
+  "max_narration_silence_s": 1.0,
+  "chapters": [
+    {
+      "key": "coldopen",
+      "title": "1. Cold open — Hook [0:00–0:45; measured from Kokoro VO]",
+      "start_s": 0.0,
+      "vo_end_s": 44.8157,
+      "end_s": 45.2157,
+      "span_s": 45.2157,
+      "gap_after_s": 0.4,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "start_s": 0.0,
+          "end_s": 24.5062
+        },
+        {
+          "idx": 2,
+          "start_s": 24.7562,
+          "end_s": 44.8157
+        }
+      ],
+      "cards": [
+        "title-coldopen",
+        "coldopen-rig"
+      ],
+      "speed": 1.0,
+      "wpm": 142.7,
+      "words": 106,
+      "vo_sum_s": 44.566
+    },
+    {
+      "key": "method",
+      "title": "2. Method, harness, and the version card [0:45–2:12; measured]",
+      "start_s": 45.2157,
+      "vo_end_s": 132.0427,
+      "end_s": 132.4427,
+      "span_s": 87.227,
+      "gap_after_s": 0.4,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "start_s": 45.2157,
+          "end_s": 91.064
+        },
+        {
+          "idx": 2,
+          "start_s": 91.314,
+          "end_s": 132.0427
+        }
+      ],
+      "cards": [
+        "method-harness",
+        "version-timeline"
+      ],
+      "speed": 1.0,
+      "wpm": 135.8,
+      "words": 196,
+      "vo_sum_s": 86.577
+    },
+    {
+      "key": "prefill",
+      "title": "3. Prompt reading: 660 at 2K, 1,085 at 8K, 1,672–1,755 deep [2:12–3:25; measured]",
+      "start_s": 132.4427,
+      "vo_end_s": 205.2747,
+      "end_s": 205.6747,
+      "span_s": 73.232,
+      "gap_after_s": 0.4,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "start_s": 132.4427,
+          "end_s": 174.7599
+        },
+        {
+          "idx": 2,
+          "start_s": 175.0099,
+          "end_s": 205.2747
+        }
+      ],
+      "cards": [
+        "pp-bars",
+        "pp-cold-cost"
+      ],
+      "speed": 1.0,
+      "wpm": 145.5,
+      "words": 176,
+      "vo_sum_s": 72.582
+    },
+    {
+      "key": "decode",
+      "title": "4. Decode speed: structured vs ordinary text [3:25–5:34; measured]",
+      "start_s": 205.6747,
+      "vo_end_s": 336.2306,
+      "end_s": 336.6306,
+      "span_s": 130.9559,
+      "gap_after_s": 0.4,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "start_s": 205.6747,
+          "end_s": 246.222
+        },
+        {
+          "idx": 2,
+          "start_s": 246.472,
+          "end_s": 284.6366
+        },
+        {
+          "idx": 3,
+          "start_s": 284.8866,
+          "end_s": 336.2306
+        }
+      ],
+      "cards": [
+        "decode-struct",
+        "decode-ordinary",
+        "decode-log"
+      ],
+      "speed": 1.11,
+      "wpm": 135.6,
+      "words": 294,
+      "vo_sum_s": 130.056
+    },
+    {
+      "key": "cache",
+      "title": "5. Caching is the real superpower [5:34–7:19; measured]",
+      "start_s": 336.6306,
+      "vo_end_s": 440.9464,
+      "end_s": 441.3464,
+      "span_s": 104.7158,
+      "gap_after_s": 0.4,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "start_s": 336.6306,
+          "end_s": 373.1199
+        },
+        {
+          "idx": 2,
+          "start_s": 373.3699,
+          "end_s": 407.5202
+        },
+        {
+          "idx": 3,
+          "start_s": 407.7702,
+          "end_s": 440.9464
+        }
+      ],
+      "cards": [
+        "meter-cache",
+        "log-request32",
+        "cache-ms"
+      ],
+      "speed": 1.04,
+      "wpm": 137.0,
+      "words": 237,
+      "vo_sum_s": 103.816
+    },
+    {
+      "key": "workload",
+      "title": "6. Five days of real work [7:19–9:18; measured]",
+      "start_s": 441.3464,
+      "vo_end_s": 560.8979,
+      "end_s": 561.2979,
+      "span_s": 119.9515,
+      "gap_after_s": 0.4,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "start_s": 441.3464,
+          "end_s": 490.4861
+        },
+        {
+          "idx": 2,
+          "start_s": 490.7361,
+          "end_s": 532.4999
+        },
+        {
+          "idx": 3,
+          "start_s": 532.7499,
+          "end_s": 560.8979
+        }
+      ],
+      "cards": [
+        "daily-table",
+        "engine-summary",
+        "limits-log"
+      ],
+      "speed": 1.11,
+      "wpm": 137.1,
+      "words": 272,
+      "vo_sum_s": 119.052
+    },
+    {
+      "key": "limits",
+      "title": "7. Concurrency, cold starts, and limits [9:18–10:50; measured]",
+      "start_s": 561.2979,
+      "vo_end_s": 653.4409,
+      "end_s": 653.8409,
+      "span_s": 92.543,
+      "gap_after_s": 0.4,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "start_s": 561.2979,
+          "end_s": 608.2745
+        },
+        {
+          "idx": 2,
+          "start_s": 608.5245,
+          "end_s": 653.4409
+        }
+      ],
+      "cards": [
+        "slots-concurrency",
+        "limits-board"
+      ],
+      "speed": 1.07,
+      "wpm": 136.5,
+      "words": 209,
+      "vo_sum_s": 91.893
+    },
+    {
+      "key": "caveats",
+      "title": "8. Honest caveats [10:50–11:48; measured]",
+      "start_s": 653.8409,
+      "vo_end_s": 711.2404,
+      "end_s": 711.6404,
+      "span_s": 57.7995,
+      "gap_after_s": 0.4,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "start_s": 653.8409,
+          "end_s": 693.3279
+        },
+        {
+          "idx": 2,
+          "start_s": 693.5779,
+          "end_s": 711.2404
+        }
+      ],
+      "cards": [
+        "caveats-method",
+        "caveats-limits"
+      ],
+      "speed": 1.0,
+      "wpm": 139.6,
+      "words": 133,
+      "vo_sum_s": 57.15
+    },
+    {
+      "key": "gap",
+      "title": "9. The Gap [11:48–13:52; measured — ENDS WITH \"the Gap\"]",
+      "start_s": 711.6404,
+      "vo_end_s": 834.4962,
+      "end_s": 835.4962,
+      "span_s": 123.8558,
+      "gap_after_s": 1.0,
+      "paragraphs": [
+        {
+          "idx": 1,
+          "start_s": 711.6404,
+          "end_s": 755.7892
+        },
+        {
+          "idx": 2,
+          "start_s": 756.0392,
+          "end_s": 791.675
+        },
+        {
+          "idx": 3,
+          "start_s": 791.925,
+          "end_s": 834.4962
+        }
+      ],
+      "cards": [
+        "gap-pricing",
+        "gap-receipt",
+        "gap-endcard"
+      ],
+      "speed": 1.09,
+      "wpm": 136.8,
+      "words": 279,
+      "vo_sum_s": 122.356
+    }
+  ],
+  "card_segments": [
+    {
+      "chapter": "coldopen",
+      "paragraph": 1,
+      "card": "title-coldopen",
+      "t0": 0.0,
+      "t1": 24.7562,
+      "dur_s": 24.7562
+    },
+    {
+      "chapter": "coldopen",
+      "paragraph": 2,
+      "card": "coldopen-rig",
+      "t0": 24.7562,
+      "t1": 45.2157,
+      "dur_s": 20.4595
+    },
+    {
+      "chapter": "method",
+      "paragraph": 1,
+      "card": "method-harness",
+      "t0": 45.2157,
+      "t1": 91.314,
+      "dur_s": 46.0983
+    },
+    {
+      "chapter": "method",
+      "paragraph": 2,
+      "card": "version-timeline",
+      "t0": 91.314,
+      "t1": 132.4427,
+      "dur_s": 41.1287
+    },
+    {
+      "chapter": "prefill",
+      "paragraph": 1,
+      "card": "pp-bars",
+      "t0": 132.4427,
+      "t1": 175.0099,
+      "dur_s": 42.5672
+    },
+    {
+      "chapter": "prefill",
+      "paragraph": 2,
+      "card": "pp-cold-cost",
+      "t0": 175.0099,
+      "t1": 205.6747,
+      "dur_s": 30.6648
+    },
+    {
+      "chapter": "decode",
+      "paragraph": 1,
+      "card": "decode-struct",
+      "t0": 205.6747,
+      "t1": 246.472,
+      "dur_s": 40.7973
+    },
+    {
+      "chapter": "decode",
+      "paragraph": 2,
+      "card": "decode-ordinary",
+      "t0": 246.472,
+      "t1": 284.8866,
+      "dur_s": 38.4146
+    },
+    {
+      "chapter": "decode",
+      "paragraph": 3,
+      "card": "decode-log",
+      "t0": 284.8866,
+      "t1": 336.6306,
+      "dur_s": 51.744
+    },
+    {
+      "chapter": "cache",
+      "paragraph": 1,
+      "card": "meter-cache",
+      "t0": 336.6306,
+      "t1": 373.3699,
+      "dur_s": 36.7393
+    },
+    {
+      "chapter": "cache",
+      "paragraph": 2,
+      "card": "log-request32",
+      "t0": 373.3699,
+      "t1": 407.7702,
+      "dur_s": 34.4003
+    },
+    {
+      "chapter": "cache",
+      "paragraph": 3,
+      "card": "cache-ms",
+      "t0": 407.7702,
+      "t1": 441.3464,
+      "dur_s": 33.5762
+    },
+    {
+      "chapter": "workload",
+      "paragraph": 1,
+      "card": "daily-table",
+      "t0": 441.3464,
+      "t1": 490.7361,
+      "dur_s": 49.3897
+    },
+    {
+      "chapter": "workload",
+      "paragraph": 2,
+      "card": "engine-summary",
+      "t0": 490.7361,
+      "t1": 532.7499,
+      "dur_s": 42.0138
+    },
+    {
+      "chapter": "workload",
+      "paragraph": 3,
+      "card": "limits-log",
+      "t0": 532.7499,
+      "t1": 561.2979,
+      "dur_s": 28.548
+    },
+    {
+      "chapter": "limits",
+      "paragraph": 1,
+      "card": "slots-concurrency",
+      "t0": 561.2979,
+      "t1": 608.5245,
+      "dur_s": 47.2266
+    },
+    {
+      "chapter": "limits",
+      "paragraph": 2,
+      "card": "limits-board",
+      "t0": 608.5245,
+      "t1": 653.8409,
+      "dur_s": 45.3164
+    },
+    {
+      "chapter": "caveats",
+      "paragraph": 1,
+      "card": "caveats-method",
+      "t0": 653.8409,
+      "t1": 693.5779,
+      "dur_s": 39.737
+    },
+    {
+      "chapter": "caveats",
+      "paragraph": 2,
+      "card": "caveats-limits",
+      "t0": 693.5779,
+      "t1": 711.6404,
+      "dur_s": 18.0625
+    },
+    {
+      "chapter": "gap",
+      "paragraph": 1,
+      "card": "gap-pricing",
+      "t0": 711.6404,
+      "t1": 756.0392,
+      "dur_s": 44.3988
+    },
+    {
+      "chapter": "gap",
+      "paragraph": 2,
+      "card": "gap-receipt",
+      "t0": 756.0392,
+      "t1": 791.925,
+      "dur_s": 35.8858
+    },
+    {
+      "chapter": "gap",
+      "paragraph": 3,
+      "card": "gap-endcard",
+      "t0": 791.925,
+      "t1": 835.4962,
+      "dur_s": 43.5712
+    }
+  ],
+  "audio_placements": [
+    {
+      "chapter": "coldopen",
+      "paragraph": 1,
+      "card": "title-coldopen",
+      "global_start_s": 0.0,
+      "duration_s": 24.5062,
+      "global_end_s": 24.5062,
+      "chunk": "repo\\03-audio\\final-ep10\\chunks\\chunk-coldopen-p01.wav"
+    },
+    {
+      "chapter": "coldopen",
+      "paragraph": 2,
+      "card": "coldopen-rig",
+      "global_start_s": 24.7562,
+      "duration_s": 20.0595,
+      "global_end_s": 44.8157,
+      "chunk": "repo\\03-audio\\final-ep10\\chunks\\chunk-coldopen-p02.wav"
+    },
+    {
+      "chapter": "method",
+      "paragraph": 1,
+      "card": "method-harness",
+      "global_start_s": 45.2157,
+      "duration_s": 45.8483,
+      "global_end_s": 91.064,
+      "chunk": "repo\\03-audio\\final-ep10\\chunks\\chunk-method-p01.wav"
+    },
+    {
+      "chapter": "method",
+      "paragraph": 2,
+      "card": "version-timeline",
+      "global_start_s": 91.314,
+      "duration_s": 40.7287,
+      "global_end_s": 132.0427,
+      "chunk": "repo\\03-audio\\final-ep10\\chunks\\chunk-method-p02.wav"
+    },
+    {
+      "chapter": "prefill",
+      "paragraph": 1,
+      "card": "pp-bars",
+      "global_start_s": 132.4427,
+      "duration_s": 42.3172,
+      "global_end_s": 174.7599,
+      "chunk": "repo\\03-audio\\final-ep10\\chunks\\chunk-prefill-p01.wav"
+    },
+    {
+      "chapter": "prefill",
+      "paragraph": 2,
+      "card": "pp-cold-cost",
+      "global_start_s": 175.0099,
+      "duration_s": 30.2648,
+      "global_end_s": 205.2747,
+      "chunk": "repo\\03-audio\\final-ep10\\chunks\\chunk-prefill-p02.wav"
+    },
+    {
+      "chapter": "decode",
+      "paragraph": 1,
+      "card": "decode-struct",
+      "global_start_s": 205.6747,
+      "duration_s": 40.5473,
+      "global_end_s": 246.222,
+      "chunk": "repo\\03-audio\\final-ep10\\chunks\\chunk-decode-p01.wav"
+    },
+    {
+      "chapter": "decode",
+      "paragraph": 2,
+      "card": "decode-ordinary",
+      "global_start_s": 246.472,
+      "duration_s": 38.1646,
+      "global_end_s": 284.6366,
+      "chunk": "repo\\03-audio\\final-ep10\\chunks\\chunk-decode-p02.wav"
+    },
+    {
+      "chapter": "decode",
+      "paragraph": 3,
+      "card": "decode-log",
+      "global_start_s": 284.8866,
+      "duration_s": 51.344,
+      "global_end_s": 336.2306,
+      "chunk": "repo\\03-audio\\final-ep10\\chunks\\chunk-decode-p03.wav"
+    },
+    {
+      "chapter": "cache",
+      "paragraph": 1,
+      "card": "meter-cache",
+      "global_start_s": 336.6306,
+      "duration_s": 36.4893,
+      "global_end_s": 373.1199,
+      "chunk": "repo\\03-audio\\final-ep10\\chunks\\chunk-cache-p01.wav"
+    },
+    {
+      "chapter": "cache",
+      "paragraph": 2,
+      "card": "log-request32",
+      "global_start_s": 373.3699,
+      "duration_s": 34.1503,
+      "global_end_s": 407.5202,
+      "chunk": "repo\\03-audio\\final-ep10\\chunks\\chunk-cache-p02.wav"
+    },
+    {
+      "chapter": "cache",
+      "paragraph": 3,
+      "card": "cache-ms",
+      "global_start_s": 407.7702,
+      "duration_s": 33.1762,
+      "global_end_s": 440.9464,
+      "chunk": "repo\\03-audio\\final-ep10\\chunks\\chunk-cache-p03.wav"
+    },
+    {
+      "chapter": "workload",
+      "paragraph": 1,
+      "card": "daily-table",
+      "global_start_s": 441.3464,
+      "duration_s": 49.1397,
+      "global_end_s": 490.4861,
+      "chunk": "repo\\03-audio\\final-ep10\\chunks\\chunk-workload-p01.wav"
+    },
+    {
+      "chapter": "workload",
+      "paragraph": 2,
+      "card": "engine-summary",
+      "global_start_s": 490.7361,
+      "duration_s": 41.7638,
+      "global_end_s": 532.4999,
+      "chunk": "repo\\03-audio\\final-ep10\\chunks\\chunk-workload-p02.wav"
+    },
+    {
+      "chapter": "workload",
+      "paragraph": 3,
+      "card": "limits-log",
+      "global_start_s": 532.7499,
+      "duration_s": 28.148,
+      "global_end_s": 560.8979,
+      "chunk": "repo\\03-audio\\final-ep10\\chunks\\chunk-workload-p03.wav"
+    },
+    {
+      "chapter": "limits",
+      "paragraph": 1,
+      "card": "slots-concurrency",
+      "global_start_s": 561.2979,
+      "duration_s": 46.9766,
+      "global_end_s": 608.2745,
+      "chunk": "repo\\03-audio\\final-ep10\\chunks\\chunk-limits-p01.wav"
+    },
+    {
+      "chapter": "limits",
+      "paragraph": 2,
+      "card": "limits-board",
+      "global_start_s": 608.5245,
+      "duration_s": 44.9164,
+      "global_end_s": 653.4409,
+      "chunk": "repo\\03-audio\\final-ep10\\chunks\\chunk-limits-p02.wav"
+    },
+    {
+      "chapter": "caveats",
+      "paragraph": 1,
+      "card": "caveats-method",
+      "global_start_s": 653.8409,
+      "duration_s": 39.487,
+      "global_end_s": 693.3279,
+      "chunk": "repo\\03-audio\\final-ep10\\chunks\\chunk-caveats-p01.wav"
+    },
+    {
+      "chapter": "caveats",
+      "paragraph": 2,
+      "card": "caveats-limits",
+      "global_start_s": 693.5779,
+      "duration_s": 17.6625,
+      "global_end_s": 711.2404,
+      "chunk": "repo\\03-audio\\final-ep10\\chunks\\chunk-caveats-p02.wav"
+    },
+    {
+      "chapter": "gap",
+      "paragraph": 1,
+      "card": "gap-pricing",
+      "global_start_s": 711.6404,
+      "duration_s": 44.1488,
+      "global_end_s": 755.7892,
+      "chunk": "repo\\03-audio\\final-ep10\\chunks\\chunk-gap-p01.wav"
+    },
+    {
+      "chapter": "gap",
+      "paragraph": 2,
+      "card": "gap-receipt",
+      "global_start_s": 756.0392,
+      "duration_s": 35.6358,
+      "global_end_s": 791.675,
+      "chunk": "repo\\03-audio\\final-ep10\\chunks\\chunk-gap-p02.wav"
+    },
+    {
+      "chapter": "gap",
+      "paragraph": 3,
+      "card": "gap-endcard",
+      "global_start_s": 791.925,
+      "duration_s": 42.5712,
+      "global_end_s": 834.4962,
+      "chunk": "repo\\03-audio\\final-ep10\\chunks\\chunk-gap-p03.wav"
+    }
+  ],
+  "master_narration_wav": "repo\\03-audio\\final-ep10\\master-narration-ep10.wav",
+  "master_duration_s": 835.496,
+  "render": {
+    "generated_local": "2026-12-22",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "total_frames": 25065,
+    "segments": [
+      {
+        "chapter": "coldopen",
+        "paragraph": 1,
+        "card": "title-coldopen",
+        "t0": 0.0,
+        "t1": 24.7562,
+        "dur_s": 24.7562,
+        "index": 0,
+        "frames": 743,
+        "file": "repo\\05-exports\\video-10-work\\segs\\01-title-coldopen.mp4",
+        "motion": "zoom_in",
+        "seg_dur_s": 24.7667
+      },
+      {
+        "chapter": "coldopen",
+        "paragraph": 2,
+        "card": "coldopen-rig",
+        "t0": 24.7562,
+        "t1": 45.2157,
+        "dur_s": 20.4595,
+        "index": 1,
+        "frames": 613,
+        "file": "repo\\05-exports\\video-10-work\\segs\\02-coldopen-rig.mp4",
+        "motion": "zoom_out",
+        "seg_dur_s": 20.4333
+      },
+      {
+        "chapter": "method",
+        "paragraph": 1,
+        "card": "method-harness",
+        "t0": 45.2157,
+        "t1": 91.314,
+        "dur_s": 46.0983,
+        "index": 2,
+        "frames": 1383,
+        "file": "repo\\05-exports\\video-10-work\\segs\\03-method-harness.mp4",
+        "motion": "pan_lr",
+        "seg_dur_s": 46.1
+      },
+      {
+        "chapter": "method",
+        "paragraph": 2,
+        "card": "version-timeline",
+        "t0": 91.314,
+        "t1": 132.4427,
+        "dur_s": 41.1287,
+        "index": 3,
+        "frames": 1234,
+        "file": "repo\\05-exports\\video-10-work\\segs\\04-version-timeline.mp4",
+        "motion": "zoom_out",
+        "seg_dur_s": 41.1333
+      },
+      {
+        "chapter": "prefill",
+        "paragraph": 1,
+        "card": "pp-bars",
+        "t0": 132.4427,
+        "t1": 175.0099,
+        "dur_s": 42.5672,
+        "index": 4,
+        "frames": 1277,
+        "file": "repo\\05-exports\\video-10-work\\segs\\05-pp-bars.mp4",
+        "motion": "zoom_in",
+        "seg_dur_s": 42.5667
+      },
+      {
+        "chapter": "prefill",
+        "paragraph": 2,
+        "card": "pp-cold-cost",
+        "t0": 175.0099,
+        "t1": 205.6747,
+        "dur_s": 30.6648,
+        "index": 5,
+        "frames": 920,
+        "file": "repo\\05-exports\\video-10-work\\segs\\06-pp-cold-cost.mp4",
+        "motion": "pan_rl",
+        "seg_dur_s": 30.6667
+      },
+      {
+        "chapter": "decode",
+        "paragraph": 1,
+        "card": "decode-struct",
+        "t0": 205.6747,
+        "t1": 246.472,
+        "dur_s": 40.7973,
+        "index": 6,
+        "frames": 1224,
+        "file": "repo\\05-exports\\video-10-work\\segs\\07-decode-struct.mp4",
+        "motion": "zoom_out",
+        "seg_dur_s": 40.8
+      },
+      {
+        "chapter": "decode",
+        "paragraph": 2,
+        "card": "decode-ordinary",
+        "t0": 246.472,
+        "t1": 284.8866,
+        "dur_s": 38.4146,
+        "index": 7,
+        "frames": 1153,
+        "file": "repo\\05-exports\\video-10-work\\segs\\08-decode-ordinary.mp4",
+        "motion": "zoom_in",
+        "seg_dur_s": 38.4333
+      },
+      {
+        "chapter": "decode",
+        "paragraph": 3,
+        "card": "decode-log",
+        "t0": 284.8866,
+        "t1": 336.6306,
+        "dur_s": 51.744,
+        "index": 8,
+        "frames": 1552,
+        "file": "repo\\05-exports\\video-10-work\\segs\\09-decode-log.mp4",
+        "motion": "pan_lr",
+        "seg_dur_s": 51.7333
+      },
+      {
+        "chapter": "cache",
+        "paragraph": 1,
+        "card": "meter-cache",
+        "t0": 336.6306,
+        "t1": 373.3699,
+        "dur_s": 36.7393,
+        "index": 9,
+        "frames": 1102,
+        "file": "repo\\05-exports\\video-10-work\\segs\\10-meter-cache.mp4",
+        "motion": "zoom_in",
+        "seg_dur_s": 36.7333
+      },
+      {
+        "chapter": "cache",
+        "paragraph": 2,
+        "card": "log-request32",
+        "t0": 373.3699,
+        "t1": 407.7702,
+        "dur_s": 34.4003,
+        "index": 10,
+        "frames": 1032,
+        "file": "repo\\05-exports\\video-10-work\\segs\\11-log-request32.mp4",
+        "motion": "pan_ud",
+        "seg_dur_s": 34.4
+      },
+      {
+        "chapter": "cache",
+        "paragraph": 3,
+        "card": "cache-ms",
+        "t0": 407.7702,
+        "t1": 441.3464,
+        "dur_s": 33.5762,
+        "index": 11,
+        "frames": 1007,
+        "file": "repo\\05-exports\\video-10-work\\segs\\12-cache-ms.mp4",
+        "motion": "zoom_out",
+        "seg_dur_s": 33.5667
+      },
+      {
+        "chapter": "workload",
+        "paragraph": 1,
+        "card": "daily-table",
+        "t0": 441.3464,
+        "t1": 490.7361,
+        "dur_s": 49.3897,
+        "index": 12,
+        "frames": 1482,
+        "file": "repo\\05-exports\\video-10-work\\segs\\13-daily-table.mp4",
+        "motion": "zoom_in",
+        "seg_dur_s": 49.4
+      },
+      {
+        "chapter": "workload",
+        "paragraph": 2,
+        "card": "engine-summary",
+        "t0": 490.7361,
+        "t1": 532.7499,
+        "dur_s": 42.0138,
+        "index": 13,
+        "frames": 1260,
+        "file": "repo\\05-exports\\video-10-work\\segs\\14-engine-summary.mp4",
+        "motion": "pan_rl",
+        "seg_dur_s": 42.0
+      },
+      {
+        "chapter": "workload",
+        "paragraph": 3,
+        "card": "limits-log",
+        "t0": 532.7499,
+        "t1": 561.2979,
+        "dur_s": 28.548,
+        "index": 14,
+        "frames": 857,
+        "file": "repo\\05-exports\\video-10-work\\segs\\15-limits-log.mp4",
+        "motion": "zoom_out",
+        "seg_dur_s": 28.5667
+      },
+      {
+        "chapter": "limits",
+        "paragraph": 1,
+        "card": "slots-concurrency",
+        "t0": 561.2979,
+        "t1": 608.5245,
+        "dur_s": 47.2266,
+        "index": 15,
+        "frames": 1417,
+        "file": "repo\\05-exports\\video-10-work\\segs\\16-slots-concurrency.mp4",
+        "motion": "zoom_out",
+        "seg_dur_s": 47.2333
+      },
+      {
+        "chapter": "limits",
+        "paragraph": 2,
+        "card": "limits-board",
+        "t0": 608.5245,
+        "t1": 653.8409,
+        "dur_s": 45.3164,
+        "index": 16,
+        "frames": 1359,
+        "file": "repo\\05-exports\\video-10-work\\segs\\17-limits-board.mp4",
+        "motion": "pan_ud",
+        "seg_dur_s": 45.3
+      },
+      {
+        "chapter": "caveats",
+        "paragraph": 1,
+        "card": "caveats-method",
+        "t0": 653.8409,
+        "t1": 693.5779,
+        "dur_s": 39.737,
+        "index": 17,
+        "frames": 1192,
+        "file": "repo\\05-exports\\video-10-work\\segs\\18-caveats-method.mp4",
+        "motion": "pan_lr",
+        "seg_dur_s": 39.7333
+      },
+      {
+        "chapter": "caveats",
+        "paragraph": 2,
+        "card": "caveats-limits",
+        "t0": 693.5779,
+        "t1": 711.6404,
+        "dur_s": 18.0625,
+        "index": 18,
+        "frames": 542,
+        "file": "repo\\05-exports\\video-10-work\\segs\\19-caveats-limits.mp4",
+        "motion": "zoom_in",
+        "seg_dur_s": 18.0667
+      },
+      {
+        "chapter": "gap",
+        "paragraph": 1,
+        "card": "gap-pricing",
+        "t0": 711.6404,
+        "t1": 756.0392,
+        "dur_s": 44.3988,
+        "index": 19,
+        "frames": 1332,
+        "file": "repo\\05-exports\\video-10-work\\segs\\20-gap-pricing.mp4",
+        "motion": "zoom_in",
+        "seg_dur_s": 44.4
+      },
+      {
+        "chapter": "gap",
+        "paragraph": 2,
+        "card": "gap-receipt",
+        "t0": 756.0392,
+        "t1": 791.925,
+        "dur_s": 35.8858,
+        "index": 20,
+        "frames": 1077,
+        "file": "repo\\05-exports\\video-10-work\\segs\\21-gap-receipt.mp4",
+        "motion": "zoom_out",
+        "seg_dur_s": 35.9
+      },
+      {
+        "chapter": "gap",
+        "paragraph": 3,
+        "card": "gap-endcard",
+        "t0": 791.925,
+        "t1": 835.4962,
+        "dur_s": 43.5712,
+        "index": 21,
+        "frames": 1307,
+        "file": "repo\\05-exports\\video-10-work\\segs\\22-gap-endcard.mp4",
+        "motion": "zoom_in",
+        "seg_dur_s": 43.5667
+      }
+    ],
+    "video_full_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "30/1",
+          "nb_frames": "25065"
+        }
+      ],
+      "format": {
+        "duration": "835.500000",
+        "size": "34650670",
+        "bit_rate": "331783"
+      }
+    },
+    "final_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "30/1",
+          "nb_frames": "25065"
+        },
+        {
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "nb_frames": "39165"
+        }
+      ],
+      "format": {
+        "duration": "835.500000",
+        "size": "55222593",
+        "bit_rate": "528762"
+      }
+    },
+    "final_path": "repo\\05-exports\\video-10-draft-v1.mp4",
+    "audio": "master narration WAV -> AAC 48 kHz stereo 192k"
+  }
+}

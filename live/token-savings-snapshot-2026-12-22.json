@@ -1,0 +1,698 @@
+{
+  "since": 1793204307.3815117,
+  "models": {
+    "maya-minimax-maya-s.json": {
+      "since": 1793204307.381545,
+      "bands": {
+        "base": {
+          "input": 734,
+          "cached": 430,
+          "output": 1022,
+          "requests": 6
+        },
+        "peak": {
+          "input": 0,
+          "cached": 0,
+          "output": 0,
+          "requests": 0
+        }
+      },
+      "model": "minimax-m3.1-flash",
+      "quant": "Maya-S"
+    },
+    "maya-maya-l.json": {
+      "since": 1793216212.6281006,
+      "bands": {
+        "base": {
+          "input": 86264843,
+          "cached": 2365285380,
+          "output": 7117708,
+          "requests": 11227
+        },
+        "peak": {
+          "input": 0,
+          "cached": 0,
+          "output": 0,
+          "requests": 0
+        }
+      },
+      "model": "glm-5.3-flash",
+      "quant": "Maya-L"
+    },
+    "maya-ds4.json": {
+      "since": 1793218620.3513243,
+      "bands": {
+        "base": {
+          "input": 9123897,
+          "cached": 336520769,
+          "output": 2556699,
+          "requests": 1594
+        },
+        "peak": {
+          "input": 757767,
+          "cached": 81370587,
+          "output": 784510,
+          "requests": 543
+        }
+      },
+      "model": "deepseek-v4.1-flash",
+      "quant": "Maya-S"
+    },
+    "maya-mm3.json": {
+      "since": 1793303259.670337,
+      "bands": {
+        "base": {
+          "input": 21386,
+          "cached": 697,
+          "output": 92809,
+          "requests": 12
+        },
+        "peak": {
+          "input": 0,
+          "cached": 0,
+          "output": 0,
+          "requests": 0
+        }
+      },
+      "model": "minimax-m3.1-flash",
+      "quant": "EXL3 3.5 bpw"
+    },
+    "maya-qwen-ud-iq2_xs.json": {
+      "since": 1794539377.1751416,
+      "bands": {
+        "base": {
+          "input": 30503,
+          "cached": 19343,
+          "output": 5693,
+          "requests": 21
+        },
+        "peak": {
+          "input": 0,
+          "cached": 0,
+          "output": 0,
+          "requests": 0
+        }
+      },
+      "model": "qwen3.8-flash-next",
+      "quant": "unsloth UD-IQ2_XS"
+    },
+    "maya-cyber-frost.json": {
+      "since": 1794539767.8456943,
+      "bands": {
+        "base": {
+          "input": 23545,
+          "cached": 19714,
+          "output": 4938,
+          "requests": 6
+        },
+        "peak": {
+          "input": 0,
+          "cached": 0,
+          "output": 0,
+          "requests": 0
+        }
+      },
+      "model": "cyber-frost-3.8-ps",
+      "quant": "Q5_K_M"
+    },
+    "maya-glm-5.3-ud-iq2_m.json": {
+      "since": 1794701575.7888691,
+      "bands": {
+        "base": {
+          "input": 35518,
+          "cached": 35268,
+          "output": 1186,
+          "requests": 6
+        },
+        "peak": {
+          "input": 0,
+          "cached": 0,
+          "output": 0,
+          "requests": 0
+        }
+      },
+      "model": "glm-5.3",
+      "quant": "UD-IQ2_M"
+    },
+    "maya-glm-5.3-maya-xs.json": {
+      "since": 1794715141.6629708,
+      "bands": {
+        "base": {
+          "input": 2279,
+          "cached": 325,
+          "output": 108006,
+          "requests": 42
+        },
+        "peak": {
+          "input": 0,
+          "cached": 0,
+          "output": 0,
+          "requests": 0
+        }
+      },
+      "model": "glm-5.3",
+      "quant": "Maya-XS"
+    },
+    "maya-hy4-flash-maya-l.json": {
+      "since": 1795380776.4178486,
+      "bands": {
+        "base": {
+          "input": 90740,
+          "cached": 465931,
+          "output": 7893,
+          "requests": 37
+        },
+        "peak": {
+          "input": 0,
+          "cached": 0,
+          "output": 0,
+          "requests": 0
+        }
+      },
+      "model": "hy4-flash",
+      "quant": "Maya-L"
+    },
+    "maya-v04-qwen-32gb.json": {
+      "since": 1796246474.953965,
+      "bands": {
+        "base": {
+          "input": 83126,
+          "cached": 256,
+          "output": 3410,
+          "requests": 20
+        },
+        "peak": {
+          "input": 0,
+          "cached": 0,
+          "output": 0,
+          "requests": 0
+        }
+      },
+      "model": "qwen3.8-flash-32gb",
+      "quant": "unsloth UD-IQ2_XS"
+    },
+    "maya-v04-qwen-16gb.json": {
+      "since": 1796247013.304282,
+      "bands": {
+        "base": {
+          "input": 83126,
+          "cached": 256,
+          "output": 3462,
+          "requests": 20
+        },
+        "peak": {
+          "input": 0,
+          "cached": 0,
+          "output": 0,
+          "requests": 0
+        }
+      },
+      "model": "qwen3.8-flash-16gb",
+      "quant": "unsloth UD-IQ2_XS"
+    },
+    "maya-qwen4-fitq-4.0bpw.json": {
+      "since": 1797302044.4914806,
+      "bands": {
+        "base": {
+          "input": 1463090,
+          "cached": 81466428,
+          "output": 489835,
+          "requests": 401
+        },
+        "peak": {
+          "input": 0,
+          "cached": 0,
+          "output": 0,
+          "requests": 0
+        }
+      },
+      "model": "qwen4-35b-a3b",
+      "quant": "FITQ-4.0bpw"
+    },
+    "maya-qwen4-fitq-4.0bpw-g01.json": {
+      "since": 1797302359.0271168,
+      "bands": {
+        "base": {
+          "input": 1118,
+          "cached": 1116,
+          "output": 1024,
+          "requests": 2
+        },
+        "peak": {
+          "input": 0,
+          "cached": 0,
+          "output": 0,
+          "requests": 0
+        }
+      },
+      "model": "qwen4-35b-a3b",
+      "quant": "FITQ-4.0bpw"
+    },
+    "maya-qwen4-fitq-4.0bpw-g0123.json": {
+      "since": 1797302507.8385777,
+      "bands": {
+        "base": {
+          "input": 1118,
+          "cached": 1116,
+          "output": 1024,
+          "requests": 2
+        },
+        "peak": {
+          "input": 0,
+          "cached": 0,
+          "output": 0,
+          "requests": 0
+        }
+      },
+      "model": "qwen4-35b-a3b",
+      "quant": "FITQ-4.0bpw"
+    },
+    "maya-qwen4-fitq-4.0bpw-gall.json": {
+      "since": 1797302594.8484657,
+      "bands": {
+        "base": {
+          "input": 1118,
+          "cached": 1116,
+          "output": 1024,
+          "requests": 2
+        },
+        "peak": {
+          "input": 0,
+          "cached": 0,
+          "output": 0,
+          "requests": 0
+        }
+      },
+      "model": "qwen4-35b-a3b",
+      "quant": "FITQ-4.0bpw"
+    },
+    "maya-dsv4-1214.json": {
+      "since": 1797479579.6127422,
+      "bands": {
+        "base": {
+          "input": 27372011,
+          "cached": 423263396,
+          "output": 2117694,
+          "requests": 1655
+        },
+        "peak": {
+          "input": 0,
+          "cached": 0,
+          "output": 0,
+          "requests": 0
+        }
+      },
+      "model": "dsv4-1214",
+      "quant": "Maya-S"
+    },
+    "maya-maya-l-diag.json": {
+      "since": 1797565799.533753,
+      "bands": {
+        "base": {
+          "input": 8253,
+          "cached": 0,
+          "output": 21,
+          "requests": 3
+        },
+        "peak": {
+          "input": 0,
+          "cached": 0,
+          "output": 0,
+          "requests": 0
+        }
+      },
+      "model": "glm-5.3-flash",
+      "quant": "Maya-L"
+    }
+  },
+  "prices": {},
+  "usage": {
+    "since": 1796341309.2145827,
+    "days": {
+      "2026-12-03": {
+        "api\tglm-5.3-flash\tPython-urllib": [
+          72522,
+          56,
+          14407,
+          15
+        ],
+        "api\tqwen3.8-flash-32gb\tPython-urllib": [
+          41691,
+          128,
+          1718,
+          10
+        ],
+        "api\tqwen3.8-flash-16gb\tPython-urllib": [
+          41691,
+          128,
+          1718,
+          10
+        ],
+        "api\tglm-5.3-flash\topencode": [
+          76130837,
+          75249245,
+          122364,
+          233
+        ]
+      },
+      "2026-12-04": {
+        "api\tglm-5.3-flash\topencode": [
+          206584970,
+          205448823,
+          301624,
+          639
+        ],
+        "api\tglm-5.3-flash\tPython-urllib": [
+          36557,
+          0,
+          25125,
+          5
+        ]
+      },
+      "2026-12-05": {
+        "api\tglm-5.3-flash\topencode": [
+          54009280,
+          53360874,
+          281501,
+          452
+        ],
+        "api\tglm-5.3-flash\tcurl": [
+          20,
+          0,
+          5,
+          1
+        ],
+        "api\tglm-5.3-flash\tPython-urllib": [
+          4726,
+          0,
+          677,
+          1
+        ]
+      },
+      "2026-12-06": {
+        "api\tglm-5.3-flash\topencode": [
+          216333978,
+          214710066,
+          656200,
+          982
+        ]
+      },
+      "2026-12-07": {
+        "api\tglm-5.3-flash\topencode": [
+          98216779,
+          96590050,
+          365570,
+          494
+        ]
+      },
+      "2026-12-08": {
+        "api\tglm-5.3-flash\topencode": [
+          32050548,
+          26437000,
+          123772,
+          182
+        ]
+      },
+      "2026-12-09": {
+        "api\tglm-5.3-flash\topencode": [
+          191567227,
+          175842202,
+          233750,
+          688
+        ],
+        "api\tglm-5.3-flash\tPython-urllib": [
+          59231,
+          0,
+          28821,
+          12
+        ]
+      },
+      "2026-12-10": {
+        "api\tglm-5.3-flash\topencode": [
+          64988688,
+          57882810,
+          121172,
+          269
+        ],
+        "web\tdeepseek-v4.1-flash\t": [
+          36429,
+          18207,
+          180,
+          4
+        ],
+        "api\tdeepseek-v4.1-flash\topencode": [
+          13919026,
+          13097311,
+          12410,
+          34
+        ],
+        "api\tdeepseek-v4.1-flash\tcurl": [
+          153,
+          0,
+          98,
+          4
+        ]
+      },
+      "2026-12-11": {
+        "api\tglm-5.3-flash\topencode": [
+          48682125,
+          48059582,
+          174716,
+          321
+        ],
+        "api\tdeepseek-v4.1-flash\topencode": [
+          1599916,
+          1556504,
+          32147,
+          34
+        ],
+        "api\tglm-5.3-flash\tPython-urllib": [
+          22357,
+          0,
+          9854,
+          3
+        ]
+      },
+      "2026-12-12": {
+        "api\tglm-5.3-flash\topencode": [
+          151044737,
+          150481336,
+          103972,
+          400
+        ]
+      },
+      "2026-12-13": {
+        "api\tdeepseek-v4.1-flash\topencode": [
+          155554394,
+          148136885,
+          1447891,
+          860
+        ],
+        "api\tdeepseek-v4.1-flash\tcurl": [
+          463,
+          248,
+          535,
+          15
+        ],
+        "api\tdeepseek-v4.1-flash\tPython-urllib": [
+          45,
+          0,
+          39,
+          1
+        ],
+        "api\tdeepseek-v4.1-flash\tother": [
+          150022,
+          150008,
+          2201,
+          14
+        ]
+      },
+      "2026-12-14": {
+        "api\tglm-5.3-flash\topencode": [
+          47048,
+          29555,
+          1105,
+          5
+        ],
+        "api\tqwen4-35b-a3b\tPython-urllib": [
+          77079,
+          6787,
+          7188,
+          29
+        ],
+        "api\tqwen4-35b-a3b\tcurl": [
+          106,
+          26,
+          160,
+          3
+        ],
+        "api\tqwen4-35b-a3b\topencode": [
+          839518,
+          839517,
+          2289,
+          1
+        ]
+      },
+      "2026-12-15": {
+        "api\tqwen4-35b-a3b\topencode": [
+          81949603,
+          80585504,
+          432468,
+          357
+        ],
+        "api\tqwen4-35b-a3b\tPython-urllib": [
+          38357,
+          22768,
+          49068,
+          10
+        ],
+        "web\tqwen4-35b-a3b\t": [
+          266,
+          240,
+          1324,
+          3
+        ]
+      },
+      "2026-12-16": {
+        "api\tqwen4-35b-a3b\topencode": [
+          31263,
+          14934,
+          394,
+          3
+        ],
+        "api\tqwen4-35b-a3b\tcurl": [
+          28,
+          0,
+          16,
+          1
+        ],
+        "api\tdsv4-1214\tcurl": [
+          36,
+          0,
+          18,
+          1
+        ]
+      },
+      "2026-12-17": {
+        "api\tglm-5.3-flash\topencode": [
+          11281564,
+          8192388,
+          107836,
+          187
+        ],
+        "web\tglm-5.3-flash\t": [
+          13,
+          0,
+          175,
+          1
+        ],
+        "api\tdsv4-1214\tcurl": [
+          36,
+          0,
+          19,
+          1
+        ],
+        "api\tdsv4-1214\topencode": [
+          25988382,
+          25155059,
+          154292,
+          142
+        ],
+        "api\tglm-5.3-flash\tcurl": [
+          18,
+          0,
+          11,
+          1
+        ],
+        "api\tglm-5.3-flash\tPython-urllib": [
+          996606,
+          161340,
+          7614,
+          60
+        ]
+      },
+      "2026-12-18": {
+        "api\tglm-5.3-flash\topencode": [
+          46044999,
+          41205509,
+          238808,
+          371
+        ],
+        "api\tglm-5.3-flash\tcurl": [
+          378704,
+          90371,
+          320,
+          33
+        ]
+      },
+      "2026-12-19": {
+        "api\tglm-5.3-flash\topencode": [
+          271592,
+          239043,
+          5110,
+          12
+        ],
+        "web\tdsv4-1214\t": [
+          79,
+          30,
+          111,
+          2
+        ],
+        "api\tdsv4-1214\topencode": [
+          28755191,
+          11603649,
+          343799,
+          209
+        ]
+      },
+      "2026-12-20": {
+        "api\tdsv4-1214\topencode": [
+          152365877,
+          145612241,
+          558972,
+          425
+        ],
+        "api\tdsv4-1214\tPython-urllib": [
+          66611,
+          0,
+          3652,
+          13
+        ]
+      },
+      "2026-12-21": {
+        "api\tdsv4-1214\topencode": [
+          233286814,
+          231615439,
+          919854,
+          754
+        ],
+        "api\tdsv4-1214\tcurl": [
+          65,
+          0,
+          1044,
+          2
+        ],
+        "api\tdsv4-1214\tPython-urllib": [
+          110369,
+          218,
+          54934,
+          33
+        ]
+      },
+      "2026-12-22": {
+        "api\tdsv4-1214\topencode": [
+          10059791,
+          9275810,
+          56999,
+          33
+        ],
+        "api\tdsv4-1214\tPython-urllib": [
+          2156,
+          950,
+          24000,
+          40
+        ]
+      }
+    }
+  }
+}

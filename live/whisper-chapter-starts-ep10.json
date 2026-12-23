@@ -1,0 +1,76 @@
+{
+  "planned_vs_whisper_measured_starts": [
+    [
+      "coldopen",
+      0.0,
+      0.0,
+      0.0,
+      "0:00",
+      " Everybody told me eight Tesla V100s were too old to be fast"
+    ],
+    [
+      "method",
+      45.22,
+      45.2,
+      -0.02,
+      "0:45",
+      " Quick method disclosure."
+    ],
+    [
+      "prefill",
+      132.44,
+      132.48,
+      0.04,
+      "2:12",
+      " Start with prompt reading,"
+    ],
+    [
+      "decode",
+      205.67,
+      205.7,
+      0.03,
+      "3:25",
+      " Decode speed is where the honesty gets interesting."
+    ],
+    [
+      "cache",
+      336.63,
+      336.66,
+      0.03,
+      "5:36",
+      " Cache reuse is the real superpower."
+    ],
+    [
+      "workload",
+      441.35,
+      441.38,
+      0.03,
+      "7:21",
+      " The meter window was 5.74 days, 137.9 hours"
+    ],
+    [
+      "limits",
+      561.3,
+      561.3,
+      0.0,
+      "9:21",
+      " Concurrency changed today."
+    ],
+    [
+      "caveats",
+      653.84,
+      653.88,
+      0.04,
+      "10:53",
+      " Honest caveats."
+    ],
+    [
+      "gap",
+      711.64,
+      711.66,
+      0.02,
+      "11:51",
+      " Now the gap."
+    ]
+  ]
+}
