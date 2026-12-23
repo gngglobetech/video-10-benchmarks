@@ -56,5 +56,6 @@ execute it.
 
 ## License / attribution
 
-Channel: Douglas AI - GNG Globetech. Measurements and docs in this repo are provided for transparency/reproduction.
+Channel: Douglas AI - GNG Globetech. Watch the video: https://youtu.be/9Tj8rUmAUzs
+Measurements and docs in this repo are provided for transparency/reproduction.
 Official vendor pricing text is quoted with source URL and fetch date.
